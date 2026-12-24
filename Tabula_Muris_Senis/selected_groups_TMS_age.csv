@@ -1,0 +1,37 @@
+tissue,cell_type,donor,n_cells,age_m,sex,n_mice,mice,arms,family,compartment
+Limb_Muscle,endothelial cell,1m,1504,1,male,2,1-M-62;1-M-63,ageing,endothelial,endothelial
+Limb_Muscle,endothelial cell,18m,1081,18,female;male,4,18-F-50;18-F-51;18-M-52;18-M-53,ageing,endothelial,endothelial
+Limb_Muscle,endothelial cell,24m,1683,24,male,4,24-M-58;24-M-59;24-M-60;24-M-61,ageing,endothelial,endothelial
+Limb_Muscle,endothelial cell,30m,1184,30,male,2,30-M-4;30-M-5,ageing,endothelial,endothelial
+Tongue,basal cell of epidermis,1m,1778,1,male,2,1-M-62;1-M-63,ageing,basal,epithelial
+Tongue,basal cell of epidermis,3m,3964,3,female;male,3,3-F-56;3-M-8;3-M-9,ageing+young,basal,epithelial
+Tongue,basal cell of epidermis,18m,1833,18,male,1,18-M-52,ageing,basal,epithelial
+Tongue,basal cell of epidermis,24m,1788,24,male,3,24-M-58;24-M-59;24-M-60,ageing,basal,epithelial
+Tongue,keratinocyte,1m,2711,1,male,2,1-M-62;1-M-63,ageing,keratinocyte,epithelial
+Tongue,keratinocyte,3m,3536,3,female;male,3,3-F-56;3-M-8;3-M-9,ageing+young,keratinocyte,epithelial
+Tongue,keratinocyte,18m,1819,18,male,1,18-M-52,ageing,keratinocyte,epithelial
+Tongue,keratinocyte,24m,3076,24,male,3,24-M-58;24-M-59;24-M-60,ageing,keratinocyte,epithelial
+Bladder,bladder urothelial cell,3m,1136,3,female;male,3,3-F-56;3-M-8;3-M-9,ageing+young,tissue-specific,epithelial
+Bladder,bladder urothelial cell,18m,1385,18,male,1,18-M-52,ageing,tissue-specific,epithelial
+Bladder,bladder urothelial cell,24m,2522,24,male,3,24-M-58;24-M-59;24-M-60,ageing,tissue-specific,epithelial
+Spleen,B cell,1m,1755,1,male,1,1-M-63,ageing,B cell,immune
+Spleen,B cell,3m,4668,3,female;male,2,3-F-56;3-M-8,ageing+young,B cell,immune
+Spleen,B cell,18m,4571,18,female,2,18-F-50;18-F-51,ageing,B cell,immune
+Spleen,B cell,21m,4462,21,female,2,21-F-54;21-F-55,ageing,B cell,immune
+Spleen,B cell,24m,2138,24,male,2,24-M-58;24-M-59,ageing,B cell,immune
+Spleen,B cell,30m,4472,30,male,4,30-M-2;30-M-3;30-M-4;30-M-5,ageing,B cell,immune
+Mammary_Gland,T cell,3m,1829,3,female,2,3-F-56;3-F-57,young,T cell,immune
+Spleen,T cell,3m,1487,3,female;male,2,3-F-56;3-M-8,young,T cell,immune
+Marrow,granulocytopoietic cell,18m,1274,18,female;male,4,18-F-50;18-F-51;18-M-52;18-M-53,ageing,tissue-specific,immune
+Marrow,granulocytopoietic cell,24m,1683,24,male,4,24-M-58;24-M-59;24-M-60;24-M-61,ageing,tissue-specific,immune
+Marrow,granulocytopoietic cell,30m,2269,30,male,3,30-M-2;30-M-3;30-M-5,ageing,tissue-specific,immune
+Trachea,fibroblast,3m,1652,3,male,2,3-M-5/6;3-M-7/8,young,fibroblast,stromal
+Lung,fibroblast of lung,3m,1143,3,female;male,4,3-F-56;3-F-57;3-M-5/6;3-M-7/8,young,fibroblast,stromal
+Trachea,mesenchymal progenitor cell,3m,1676,3,male,2,3-M-5/6;3-M-7/8,young,mesenchymal stem cell,stromal
+Limb_Muscle,mesenchymal stem cell,1m,2356,1,male,2,1-M-62;1-M-63,ageing,mesenchymal stem cell,stromal
+Limb_Muscle,mesenchymal stem cell,3m,1468,3,female,2,3-F-56;3-F-57,ageing+young,mesenchymal stem cell,stromal
+Limb_Muscle,mesenchymal stem cell,18m,2957,18,female;male,4,18-F-50;18-F-51;18-M-52;18-M-53,ageing,mesenchymal stem cell,stromal
+Limb_Muscle,mesenchymal stem cell,21m,2007,21,female,2,21-F-54;21-F-55,ageing,mesenchymal stem cell,stromal
+Limb_Muscle,mesenchymal stem cell,24m,3217,24,male,4,24-M-58;24-M-59;24-M-60;24-M-61,ageing,mesenchymal stem cell,stromal
+Limb_Muscle,mesenchymal stem cell,30m,1032,30,male,2,30-M-4;30-M-5,ageing,mesenchymal stem cell,stromal
+Trachea,chondrocyte,3m,1630,3,male,2,3-M-5/6;3-M-7/8,young,tissue-specific,stromal

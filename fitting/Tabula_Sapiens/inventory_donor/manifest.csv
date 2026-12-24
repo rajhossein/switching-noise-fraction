@@ -1,0 +1,896 @@
+tissue,cell_type,donor,n_cells,n_donors,max_cells_one_donor,passes_min_cells,written,source
+Lung,macrophage,TSP1,8530,1,8530,True,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,acinar cell of salivary gland,TSP14,8346,1,8346,True,False,Tabula_Sapiens_metadata.csv
+Kidney,kidney epithelial cell,TSP2,8158,1,8158,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,b cell,TSP14,7848,1,7848,True,False,Tabula_Sapiens_metadata.csv
+Blood,erythrocyte,TSP7,7527,1,7527,True,False,Tabula_Sapiens_metadata.csv
+Heart,cardiac muscle cell,TSP12,7191,1,7191,True,False,Tabula_Sapiens_metadata.csv
+Muscle,mesenchymal stem cell,TSP2,7130,1,7130,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,b cell,TSP7,6960,1,6960,True,False,Tabula_Sapiens_metadata.csv
+Blood,monocyte,TSP2,6819,1,6819,True,False,Tabula_Sapiens_metadata.csv
+Prostate,epithelial cell,TSP8,6263,1,6263,True,False,Tabula_Sapiens_metadata.csv
+Fat,fibroblast,TSP10,6191,1,6191,True,False,Tabula_Sapiens_metadata.csv
+Blood,neutrophil,TSP14,5834,1,5834,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,cd4-positive alpha-beta t cell,TSP14,5342,1,5342,True,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,"cd4-positive, alpha-beta t cell",TSP14,5257,1,5257,True,False,Tabula_Sapiens_metadata.csv
+Mammary,luminal epithelial cell of mammary gland,TSP4,5160,1,5160,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,cd8-positive alpha-beta t cell,TSP14,5070,1,5070,True,False,Tabula_Sapiens_metadata.csv
+Muscle,mesenchymal stem cell,TSP14,4858,1,4858,True,False,Tabula_Sapiens_metadata.csv
+Tongue,basal cell,TSP7,4715,1,4715,True,False,Tabula_Sapiens_metadata.csv
+Thymus,cd4-positive helper t cell,TSP2,4248,1,4248,True,False,Tabula_Sapiens_metadata.csv
+Lung,type ii pneumocyte,TSP14,3864,1,3864,True,False,Tabula_Sapiens_metadata.csv
+Lung,type ii pneumocyte,TSP2,3854,1,3854,True,False,Tabula_Sapiens_metadata.csv
+Pancreas,pancreatic acinar cell,TSP1,3851,1,3851,True,False,Tabula_Sapiens_metadata.csv
+Spleen,neutrophil,TSP14,3814,1,3814,True,False,Tabula_Sapiens_metadata.csv
+Trachea,basal cell,TSP2,3798,1,3798,True,False,Tabula_Sapiens_metadata.csv
+Tongue,keratinocyte,TSP14,3648,1,3648,True,False,Tabula_Sapiens_metadata.csv
+Lung,macrophage,TSP2,3497,1,3497,True,False,Tabula_Sapiens_metadata.csv
+Thymus,cd4-positive helper t cell,TSP14,3356,1,3356,True,False,Tabula_Sapiens_metadata.csv
+Thymus,fibroblast,TSP14,3251,1,3251,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,t cell,TSP14,3228,1,3228,True,False,Tabula_Sapiens_metadata.csv
+Prostate,basal cell of prostate epithelium,TSP8,3143,1,3143,True,False,Tabula_Sapiens_metadata.csv
+Bladder,fibroblast,TSP1,3081,1,3081,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,type i nk t cell,TSP14,3030,1,3030,True,False,Tabula_Sapiens_metadata.csv
+Spleen,classical monocyte,TSP14,2959,1,2959,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,memory b cell,TSP2,2919,1,2919,True,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,"cd4-positive, alpha-beta t cell",TSP14,2872,1,2872,True,False,Tabula_Sapiens_metadata.csv
+Uterus,fibroblast,TSP4,2860,1,2860,True,False,Tabula_Sapiens_metadata.csv
+Blood,classical monocyte,TSP7,2846,1,2846,True,False,Tabula_Sapiens_metadata.csv
+Vasculature,fibroblast,TSP14,2840,1,2840,True,False,Tabula_Sapiens_metadata.csv
+Vasculature,fibroblast,TSP2,2822,1,2822,True,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,memory b cell,TSP7,2812,1,2812,True,False,Tabula_Sapiens_metadata.csv
+Spleen,memory b cell,TSP14,2775,1,2775,True,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,enterocyte of epithelium of large intestine,TSP14,2764,1,2764,True,False,Tabula_Sapiens_metadata.csv
+Spleen,"cd8-positive, alpha-beta memory t cell",TSP14,2756,1,2756,True,False,Tabula_Sapiens_metadata.csv
+Bladder,macrophage,TSP2,2636,1,2636,True,False,Tabula_Sapiens_metadata.csv
+Thymus,innate lymphoid cell,TSP14,2594,1,2594,True,False,Tabula_Sapiens_metadata.csv
+Heart,cardiac endothelial cell,TSP12,2557,1,2557,True,False,Tabula_Sapiens_metadata.csv
+Muscle,endothelial cell of vascular tree,TSP2,2338,1,2338,True,False,Tabula_Sapiens_metadata.csv
+Muscle,skeletal muscle satellite stem cell,TSP2,2338,1,2338,True,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,"cd8-positive, alpha-beta t cell",TSP14,2231,1,2231,True,False,Tabula_Sapiens_metadata.csv
+Fat,fibroblast,TSP14,2196,1,2196,True,False,Tabula_Sapiens_metadata.csv
+Eye,conjunctival epithelial cell,TSP3,2153,1,2153,True,False,Tabula_Sapiens_metadata.csv
+Mammary,t cell,TSP4,2147,1,2147,True,False,Tabula_Sapiens_metadata.csv
+Tongue,epithelial cell,TSP7,2114,1,2114,True,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,cd24 neutrophil,TSP14,2106,1,2106,True,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,"cd8-positive, alpha-beta t cell",TSP14,2105,1,2105,True,False,Tabula_Sapiens_metadata.csv
+Fat,macrophage,TSP10,2094,1,2094,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,plasma cell,TSP14,2092,1,2092,True,False,Tabula_Sapiens_metadata.csv
+Uterus,endothelial cell,TSP4,2059,1,2059,True,False,Tabula_Sapiens_metadata.csv
+Blood,classical monocyte,TSP10,2053,1,2053,True,False,Tabula_Sapiens_metadata.csv
+Lung,basal cell,TSP2,2016,1,2016,True,False,Tabula_Sapiens_metadata.csv
+Bladder,macrophage,TSP1,2004,1,2004,True,False,Tabula_Sapiens_metadata.csv
+Mammary,fibroblast of breast,TSP4,1961,1,1961,True,False,Tabula_Sapiens_metadata.csv
+Thymus,b cell,TSP14,1919,1,1919,True,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,"cd8-positive, alpha-beta t cell",TSP14,1878,1,1878,True,False,Tabula_Sapiens_metadata.csv
+Fat,endothelial cell,TSP14,1876,1,1876,True,False,Tabula_Sapiens_metadata.csv
+Blood,classical monocyte,TSP14,1875,1,1875,True,False,Tabula_Sapiens_metadata.csv
+Pancreas,endothelial cell,TSP9,1835,1,1835,True,False,Tabula_Sapiens_metadata.csv
+Spleen,plasma cell,TSP14,1829,1,1829,True,False,Tabula_Sapiens_metadata.csv
+Thymus,memory b cell,TSP2,1829,1,1829,True,False,Tabula_Sapiens_metadata.csv
+Vasculature,smooth muscle cell,TSP14,1810,1,1810,True,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,acinar cell of salivary gland,TSP7,1801,1,1801,True,False,Tabula_Sapiens_metadata.csv
+Fat,endothelial cell,TSP10,1789,1,1789,True,False,Tabula_Sapiens_metadata.csv
+Thymus,dn3 thymocyte,TSP14,1788,1,1788,True,False,Tabula_Sapiens_metadata.csv
+Bladder,bladder urothelial cell,TSP1,1784,1,1784,True,False,Tabula_Sapiens_metadata.csv
+Spleen,memory b cell,TSP2,1779,1,1779,True,False,Tabula_Sapiens_metadata.csv
+Pancreas,myeloid cell,TSP9,1771,1,1771,True,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,macrophage,TSP14,1761,1,1761,True,False,Tabula_Sapiens_metadata.csv
+Blood,nk cell,TSP7,1681,1,1681,True,False,Tabula_Sapiens_metadata.csv
+Vasculature,macrophage,TSP2,1660,1,1660,True,False,Tabula_Sapiens_metadata.csv
+Muscle,skeletal muscle satellite stem cell,TSP14,1648,1,1648,True,False,Tabula_Sapiens_metadata.csv
+Blood,erythrocyte,TSP14,1637,1,1637,True,False,Tabula_Sapiens_metadata.csv
+Blood,monocyte,TSP1,1616,1,1616,True,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,duct epithelial cell,TSP14,1572,1,1572,True,False,Tabula_Sapiens_metadata.csv
+Blood,neutrophil,TSP8,1567,1,1567,True,False,Tabula_Sapiens_metadata.csv
+Bladder,fibroblast,TSP2,1545,1,1545,True,False,Tabula_Sapiens_metadata.csv
+Pancreas,pancreatic ductal cell,TSP1,1545,1,1545,True,False,Tabula_Sapiens_metadata.csv
+Liver,hepatocyte,TSP14,1491,1,1491,True,False,Tabula_Sapiens_metadata.csv
+Thymus,plasma cell,TSP14,1465,1,1465,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,cd4-positive alpha-beta t cell,TSP7,1449,1,1449,True,False,Tabula_Sapiens_metadata.csv
+Skin,stromal cell,TSP10,1448,1,1448,True,False,Tabula_Sapiens_metadata.csv
+Eye,corneal epithelial cell,TSP15,1445,1,1445,True,False,Tabula_Sapiens_metadata.csv
+Thymus,vein endothelial cell,TSP14,1442,1,1442,True,False,Tabula_Sapiens_metadata.csv
+Thymus,vascular associated smooth muscle cell,TSP14,1439,1,1439,True,False,Tabula_Sapiens_metadata.csv
+Skin,stromal cell,TSP14,1425,1,1425,True,False,Tabula_Sapiens_metadata.csv
+Bladder,t cell,TSP2,1404,1,1404,True,False,Tabula_Sapiens_metadata.csv
+Vasculature,macrophage,TSP14,1394,1,1394,True,False,Tabula_Sapiens_metadata.csv
+Spleen,memory b cell,TSP7,1362,1,1362,True,False,Tabula_Sapiens_metadata.csv
+Blood,"cd8-positive, alpha-beta cytokine secreting effector t cell",TSP7,1361,1,1361,True,False,Tabula_Sapiens_metadata.csv
+Eye,conjunctival epithelial cell,TSP15,1339,1,1339,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,innate lymphoid cell,TSP14,1339,1,1339,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,naive b cell,TSP2,1324,1,1324,True,False,Tabula_Sapiens_metadata.csv
+Liver,macrophage,TSP6,1305,1,1305,True,False,Tabula_Sapiens_metadata.csv
+Fat,mesenchymal stem cell,TSP14,1300,1,1300,True,False,Tabula_Sapiens_metadata.csv
+Bladder,bladder urothelial cell,TSP14,1278,1,1278,True,False,Tabula_Sapiens_metadata.csv
+Vasculature,endothelial cell,TSP2,1274,1,1274,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,"naive thymus-derived cd4-positive, alpha-beta t cell",TSP2,1266,1,1266,True,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,fibroblast,TSP14,1258,1,1258,True,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,"cd4-positive, alpha-beta memory t cell",TSP2,1241,1,1241,True,False,Tabula_Sapiens_metadata.csv
+Spleen,nk cell,TSP14,1239,1,1239,True,False,Tabula_Sapiens_metadata.csv
+Blood,"cd4-positive, alpha-beta t cell",TSP2,1238,1,1238,True,False,Tabula_Sapiens_metadata.csv
+Vasculature,smooth muscle cell,TSP2,1232,1,1232,True,False,Tabula_Sapiens_metadata.csv
+Bladder,t cell,TSP1,1220,1,1220,True,False,Tabula_Sapiens_metadata.csv
+Pancreas,pancreatic acinar cell,TSP9,1147,1,1147,True,False,Tabula_Sapiens_metadata.csv
+Trachea,fibroblast,TSP6,1135,1,1135,True,False,Tabula_Sapiens_metadata.csv
+Blood,"cd4-positive, alpha-beta t cell",TSP1,1132,1,1132,True,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,naive b cell,TSP7,1120,1,1120,True,False,Tabula_Sapiens_metadata.csv
+Tongue,immune cell,TSP7,1120,1,1120,True,False,Tabula_Sapiens_metadata.csv
+Lung,type ii pneumocyte,TSP1,1109,1,1109,True,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,enterocyte of epithelium of small intestine,TSP14,1100,1,1100,True,False,Tabula_Sapiens_metadata.csv
+Lung,classical monocyte,TSP2,1099,1,1099,True,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,cd4-positive helper t cell,TSP7,1097,1,1097,True,False,Tabula_Sapiens_metadata.csv
+Eye,conjunctival epithelial cell,TSP5,1079,1,1079,True,False,Tabula_Sapiens_metadata.csv
+Spleen,"cd4-positive, alpha-beta memory t cell",TSP14,1042,1,1042,True,False,Tabula_Sapiens_metadata.csv
+Heart,hepatocyte,TSP12,1040,1,1040,True,False,Tabula_Sapiens_metadata.csv
+Prostate,luminal cell of prostate epithelium,TSP14,1032,1,1032,True,False,Tabula_Sapiens_metadata.csv
+Bladder,myofibroblast cell,TSP1,988,1,988,False,False,Tabula_Sapiens_metadata.csv
+Thymus,dn1 thymic pro-t cell,TSP14,985,1,985,False,False,Tabula_Sapiens_metadata.csv
+Lung,club cell,TSP2,977,1,977,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,macrophage,TSP14,972,1,972,False,False,Tabula_Sapiens_metadata.csv
+Bladder,myofibroblast cell,TSP2,971,1,971,False,False,Tabula_Sapiens_metadata.csv
+Blood,neutrophil,TSP7,969,1,969,False,False,Tabula_Sapiens_metadata.csv
+Prostate,"cd8-positive, alpha-beta t cell",TSP8,962,1,962,False,False,Tabula_Sapiens_metadata.csv
+Muscle,macrophage,TSP2,916,1,916,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,immature enterocyte,TSP2,906,1,906,False,False,Tabula_Sapiens_metadata.csv
+Fat,t cell,TSP10,904,1,904,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,basal cell,TSP14,891,1,891,False,False,Tabula_Sapiens_metadata.csv
+Thymus,naive b cell,TSP2,873,1,873,False,False,Tabula_Sapiens_metadata.csv
+Bladder,bladder urothelial cell,TSP2,862,1,862,False,False,Tabula_Sapiens_metadata.csv
+Muscle,capillary endothelial cell,TSP2,858,1,858,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,fibroblast,TSP14,852,1,852,False,False,Tabula_Sapiens_metadata.csv
+Lung,non-classical monocyte,TSP2,848,1,848,False,False,Tabula_Sapiens_metadata.csv
+Thymus,capillary endothelial cell,TSP2,842,1,842,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,"cd4-positive, alpha-beta t cell",TSP14,833,1,833,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,paneth cell of epithelium of large intestine,TSP14,831,1,831,False,False,Tabula_Sapiens_metadata.csv
+Spleen,classical monocyte,TSP2,828,1,828,False,False,Tabula_Sapiens_metadata.csv
+Blood,erythrocyte,TSP10,824,1,824,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,pericyte cell,TSP14,809,1,809,False,False,Tabula_Sapiens_metadata.csv
+Prostate,club cell of prostate epithelium,TSP14,788,1,788,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,fibroblast,TSP7,788,1,788,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,pancreatic ductal cell,TSP9,773,1,773,False,False,Tabula_Sapiens_metadata.csv
+Blood,naive b cell,TSP10,766,1,766,False,False,Tabula_Sapiens_metadata.csv
+Muscle,pericyte cell,TSP2,763,1,763,False,False,Tabula_Sapiens_metadata.csv
+Tongue,basal cell,TSP14,762,1,762,False,False,Tabula_Sapiens_metadata.csv
+Thymus,naive regulatory t cell,TSP14,761,1,761,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,"cd8-positive, alpha-beta memory t cell",TSP2,750,1,750,False,False,Tabula_Sapiens_metadata.csv
+Spleen,plasma cell,TSP2,749,1,749,False,False,Tabula_Sapiens_metadata.csv
+Lung,capillary endothelial cell,TSP2,744,1,744,False,False,Tabula_Sapiens_metadata.csv
+Muscle,mesenchymal stem cell,TSP1,737,1,737,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,cd8-positive alpha-beta t cell,TSP7,736,1,736,False,False,Tabula_Sapiens_metadata.csv
+Trachea,neutrophil,TSP6,727,1,727,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,type i nk t cell,TSP7,726,1,726,False,False,Tabula_Sapiens_metadata.csv
+Blood,naive b cell,TSP7,716,1,716,False,False,Tabula_Sapiens_metadata.csv
+Skin,endothelial cell,TSP10,702,1,702,False,False,Tabula_Sapiens_metadata.csv
+Fat,t cell,TSP14,697,1,697,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,regulatory t cell,TSP14,692,1,692,False,False,Tabula_Sapiens_metadata.csv
+Spleen,"naive thymus-derived cd4-positive, alpha-beta t cell",TSP14,661,1,661,False,False,Tabula_Sapiens_metadata.csv
+Bladder,fibroblast,TSP14,630,1,630,False,False,Tabula_Sapiens_metadata.csv
+Spleen,"cd8-positive, alpha-beta memory t cell",TSP2,630,1,630,False,False,Tabula_Sapiens_metadata.csv
+Fat,macrophage,TSP14,623,1,623,False,False,Tabula_Sapiens_metadata.csv
+Liver,monocyte,TSP6,599,1,599,False,False,Tabula_Sapiens_metadata.csv
+Bladder,plasma cell,TSP1,589,1,589,False,False,Tabula_Sapiens_metadata.csv
+Spleen,type i nk t cell,TSP14,589,1,589,False,False,Tabula_Sapiens_metadata.csv
+Prostate,t cell,TSP14,586,1,586,False,False,Tabula_Sapiens_metadata.csv
+Spleen,"cd8-positive, alpha-beta memory t cell",TSP7,577,1,577,False,False,Tabula_Sapiens_metadata.csv
+Thymus,fibroblast,TSP2,577,1,577,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd4-positive, alpha-beta memory t cell",TSP7,576,1,576,False,False,Tabula_Sapiens_metadata.csv
+Bladder,mast cell,TSP1,573,1,573,False,False,Tabula_Sapiens_metadata.csv
+Spleen,neutrophil,TSP7,570,1,570,False,False,Tabula_Sapiens_metadata.csv
+Thymus,vein endothelial cell,TSP2,568,1,568,False,False,Tabula_Sapiens_metadata.csv
+Spleen,naive b cell,TSP2,562,1,562,False,False,Tabula_Sapiens_metadata.csv
+Eye,eye photoreceptor cell,TSP5,557,1,557,False,False,Tabula_Sapiens_metadata.csv
+Thymus,thymocyte,TSP2,553,1,553,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd8-positive, alpha-beta t cell",TSP2,548,1,548,False,False,Tabula_Sapiens_metadata.csv
+Thymus,vascular associated smooth muscle cell,TSP2,545,1,545,False,False,Tabula_Sapiens_metadata.csv
+Skin,"cd8-positive, alpha-beta memory t cell",TSP10,544,1,544,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,monocyte,TSP14,543,1,543,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,t cell,TSP9,537,1,537,False,False,Tabula_Sapiens_metadata.csv
+Skin,macrophage,TSP10,528,1,528,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,t cell,TSP7,527,1,527,False,False,Tabula_Sapiens_metadata.csv
+Spleen,nk cell,TSP7,525,1,525,False,False,Tabula_Sapiens_metadata.csv
+Spleen,macrophage,TSP14,522,1,522,False,False,Tabula_Sapiens_metadata.csv
+Trachea,macrophage,TSP6,518,1,518,False,False,Tabula_Sapiens_metadata.csv
+Blood,nk cell,TSP10,514,1,514,False,False,Tabula_Sapiens_metadata.csv
+Uterus,t cell,TSP4,513,1,513,False,False,Tabula_Sapiens_metadata.csv
+Thymus,"cd8-positive, alpha-beta cytotoxic t cell",TSP14,501,1,501,False,False,Tabula_Sapiens_metadata.csv
+Lung,capillary aerocyte,TSP2,497,1,497,False,False,Tabula_Sapiens_metadata.csv
+Muscle,macrophage,TSP14,497,1,497,False,False,Tabula_Sapiens_metadata.csv
+Fat,myofibroblast cell,TSP14,496,1,496,False,False,Tabula_Sapiens_metadata.csv
+Tongue,immune cell,TSP14,494,1,494,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,"cd4-positive, alpha-beta t cell",TSP11,489,1,489,False,False,Tabula_Sapiens_metadata.csv
+Blood,macrophage,TSP2,488,1,488,False,False,Tabula_Sapiens_metadata.csv
+Lung,basophil,TSP1,486,1,486,False,False,Tabula_Sapiens_metadata.csv
+Fat,myofibroblast cell,TSP10,482,1,482,False,False,Tabula_Sapiens_metadata.csv
+Bladder,pericyte cell,TSP1,481,1,481,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,monocyte,TSP2,477,1,477,False,False,Tabula_Sapiens_metadata.csv
+Skin,endothelial cell,TSP14,476,1,476,False,False,Tabula_Sapiens_metadata.csv
+Prostate,endothelial cell,TSP8,471,1,471,False,False,Tabula_Sapiens_metadata.csv
+Mammary,basal cell,TSP4,470,1,470,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,b cell,TSP14,469,1,469,False,False,Tabula_Sapiens_metadata.csv
+Lung,respiratory goblet cell,TSP2,469,1,469,False,False,Tabula_Sapiens_metadata.csv
+Bladder,nk cell,TSP2,465,1,465,False,False,Tabula_Sapiens_metadata.csv
+Trachea,"cd8-positive, alpha-beta t cell",TSP6,464,1,464,False,False,Tabula_Sapiens_metadata.csv
+Bladder,macrophage,TSP14,462,1,462,False,False,Tabula_Sapiens_metadata.csv
+Lung,lung microvascular endothelial cell,TSP2,460,1,460,False,False,Tabula_Sapiens_metadata.csv
+Trachea,b cell,TSP6,459,1,459,False,False,Tabula_Sapiens_metadata.csv
+Bladder,plasma cell,TSP2,457,1,457,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,granulocyte,TSP14,454,1,454,False,False,Tabula_Sapiens_metadata.csv
+Blood,nk cell,TSP2,452,1,452,False,False,Tabula_Sapiens_metadata.csv
+Fat,nk cell,TSP10,448,1,448,False,False,Tabula_Sapiens_metadata.csv
+Eye,retinal blood vessel endothelial cell,TSP15,442,1,442,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,b cell,TSP14,441,1,441,False,False,Tabula_Sapiens_metadata.csv
+Eye,corneal keratocyte,TSP15,440,1,440,False,False,Tabula_Sapiens_metadata.csv
+Fat,neutrophil,TSP14,439,1,439,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,paneth cell of epithelium of small intestine,TSP2,437,1,437,False,False,Tabula_Sapiens_metadata.csv
+Blood,type i nk t cell,TSP7,432,1,432,False,False,Tabula_Sapiens_metadata.csv
+Spleen,macrophage,TSP2,430,1,430,False,False,Tabula_Sapiens_metadata.csv
+Spleen,plasma cell,TSP7,408,1,408,False,False,Tabula_Sapiens_metadata.csv
+Thymus,t follicular helper cell,TSP14,398,1,398,False,False,Tabula_Sapiens_metadata.csv
+Lung,"cd8-positive, alpha-beta t cell",TSP2,393,1,393,False,False,Tabula_Sapiens_metadata.csv
+Spleen,type i nk t cell,TSP7,391,1,391,False,False,Tabula_Sapiens_metadata.csv
+Uterus,vascular associated smooth muscle cell,TSP4,390,1,390,False,False,Tabula_Sapiens_metadata.csv
+Skin,mast cell,TSP10,389,1,389,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,monocyte,TSP14,386,1,386,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,large intestine goblet cell,TSP14,385,1,385,False,False,Tabula_Sapiens_metadata.csv
+Thymus,capillary endothelial cell,TSP14,383,1,383,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,nampt neutrophil,TSP14,381,1,381,False,False,Tabula_Sapiens_metadata.csv
+Lung,"cd4-positive, alpha-beta t cell",TSP2,380,1,380,False,False,Tabula_Sapiens_metadata.csv
+Muscle,capillary endothelial cell,TSP1,375,1,375,False,False,Tabula_Sapiens_metadata.csv
+Muscle,pericyte cell,TSP1,374,1,374,False,False,Tabula_Sapiens_metadata.csv
+Muscle,pericyte cell,TSP14,373,1,373,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,"cd4-positive, alpha-beta t cell",TSP2,367,1,367,False,False,Tabula_Sapiens_metadata.csv
+Prostate,myeloid cell,TSP14,365,1,365,False,False,Tabula_Sapiens_metadata.csv
+Spleen,mature nk t cell,TSP2,365,1,365,False,False,Tabula_Sapiens_metadata.csv
+Muscle,capillary endothelial cell,TSP14,364,1,364,False,False,Tabula_Sapiens_metadata.csv
+Spleen,macrophage,TSP7,360,1,360,False,False,Tabula_Sapiens_metadata.csv
+Spleen,"naive thymus-derived cd8-positive, alpha-beta t cell",TSP2,359,1,359,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,pericyte cell,TSP2,357,1,357,False,False,Tabula_Sapiens_metadata.csv
+Thymus,endothelial cell of artery,TSP14,355,1,355,False,False,Tabula_Sapiens_metadata.csv
+Lung,vein endothelial cell,TSP2,354,1,354,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,pancreatic stellate cell,TSP9,353,1,353,False,False,Tabula_Sapiens_metadata.csv
+Spleen,naive b cell,TSP7,350,1,350,False,False,Tabula_Sapiens_metadata.csv
+Thymus,"cd8-positive, alpha-beta t cell",TSP2,349,1,349,False,False,Tabula_Sapiens_metadata.csv
+Spleen,"cd4-positive, alpha-beta memory t cell",TSP7,342,1,342,False,False,Tabula_Sapiens_metadata.csv
+Blood,naive b cell,TSP2,338,1,338,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,plasma cell,TSP14,338,1,338,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,immature enterocyte,TSP2,338,1,338,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,erythroid progenitor,TSP14,334,1,334,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,innate lymphoid cell,TSP7,332,1,332,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,plasma cell,TSP14,330,1,330,False,False,Tabula_Sapiens_metadata.csv
+Liver,endothelial cell of hepatic sinusoid,TSP6,330,1,330,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd8-positive, alpha-beta t cell",TSP1,329,1,329,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,"cd8-positive, alpha-beta t cell",TSP2,327,1,327,False,False,Tabula_Sapiens_metadata.csv
+Spleen,classical monocyte,TSP7,327,1,327,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,monocyte,TSP14,326,1,326,False,False,Tabula_Sapiens_metadata.csv
+Uterus,macrophage,TSP4,326,1,326,False,False,Tabula_Sapiens_metadata.csv
+Eye,eye photoreceptor cell,TSP15,325,1,325,False,False,Tabula_Sapiens_metadata.csv
+Thymus,monocyte,TSP2,322,1,322,False,False,Tabula_Sapiens_metadata.csv
+Blood,erythrocyte,TSP2,319,1,319,False,False,Tabula_Sapiens_metadata.csv
+Prostate,macrophage,TSP8,317,1,317,False,False,Tabula_Sapiens_metadata.csv
+Kidney,macrophage,TSP2,315,1,315,False,False,Tabula_Sapiens_metadata.csv
+Bladder,mast cell,TSP2,313,1,313,False,False,Tabula_Sapiens_metadata.csv
+Lung,lung ciliated cell,TSP2,312,1,312,False,False,Tabula_Sapiens_metadata.csv
+Spleen,"naive thymus-derived cd4-positive, alpha-beta t cell",TSP7,310,1,310,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,plasma cell,TSP14,303,1,303,False,False,Tabula_Sapiens_metadata.csv
+Thymus,macrophage,TSP14,303,1,303,False,False,Tabula_Sapiens_metadata.csv
+Muscle,endothelial cell of vascular tree,TSP1,302,1,302,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,small intestine goblet cell,TSP14,300,1,300,False,False,Tabula_Sapiens_metadata.csv
+Eye,muller cell,TSP15,297,1,297,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,plasma cell,TSP7,297,1,297,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,mature enterocyte,TSP2,295,1,295,False,False,Tabula_Sapiens_metadata.csv
+Lung,classical monocyte,TSP1,291,1,291,False,False,Tabula_Sapiens_metadata.csv
+Bladder,t cell,TSP14,290,1,290,False,False,Tabula_Sapiens_metadata.csv
+Prostate,hillock-club cell of prostate epithelium,TSP8,290,1,290,False,False,Tabula_Sapiens_metadata.csv
+Spleen,endothelial cell,TSP7,287,1,287,False,False,Tabula_Sapiens_metadata.csv
+Prostate,smooth muscle cell,TSP8,285,1,285,False,False,Tabula_Sapiens_metadata.csv
+Blood,"naive thymus-derived cd4-positive, alpha-beta t cell",TSP7,280,1,280,False,False,Tabula_Sapiens_metadata.csv
+Skin,t cell,TSP10,280,1,280,False,False,Tabula_Sapiens_metadata.csv
+Spleen,"cd4-positive, alpha-beta memory t cell",TSP2,278,1,278,False,False,Tabula_Sapiens_metadata.csv
+Kidney,b cell,TSP2,274,1,274,False,False,Tabula_Sapiens_metadata.csv
+Skin,"cd8-positive, alpha-beta memory t cell",TSP14,274,1,274,False,False,Tabula_Sapiens_metadata.csv
+Blood,memory b cell,TSP10,273,1,273,False,False,Tabula_Sapiens_metadata.csv
+Trachea,basal cell,TSP6,269,1,269,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,granulocyte,TSP2,268,1,268,False,False,Tabula_Sapiens_metadata.csv
+Liver,endothelial cell,TSP14,267,1,267,False,False,Tabula_Sapiens_metadata.csv
+Muscle,t cell,TSP2,267,1,267,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,plasma cell,TSP2,264,1,264,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,endothelial cell of lymphatic vessel,TSP14,263,1,263,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,"cd8-positive, alpha-beta t cell",TSP11,258,1,258,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,"cd8-positive, alpha-beta t cell",TSP14,257,1,257,False,False,Tabula_Sapiens_metadata.csv
+Skin,muscle cell,TSP14,257,1,257,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,nk cell,TSP14,256,1,256,False,False,Tabula_Sapiens_metadata.csv
+Thymus,endothelial cell of lymphatic vessel,TSP14,256,1,256,False,False,Tabula_Sapiens_metadata.csv
+Lung,lung ciliated cell,TSP1,255,1,255,False,False,Tabula_Sapiens_metadata.csv
+Prostate,cd8b-positive nk t cell,TSP8,255,1,255,False,False,Tabula_Sapiens_metadata.csv
+Mammary,vein endothelial cell,TSP4,253,1,253,False,False,Tabula_Sapiens_metadata.csv
+Lung,intermediate monocyte,TSP2,252,1,252,False,False,Tabula_Sapiens_metadata.csv
+Lung,respiratory goblet cell,TSP1,252,1,252,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,erythroid progenitor,TSP2,249,1,249,False,False,Tabula_Sapiens_metadata.csv
+Trachea,connective tissue cell,TSP2,249,1,249,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,t cell,TSP14,245,1,245,False,False,Tabula_Sapiens_metadata.csv
+Lung,dendritic cell,TSP1,240,1,240,False,False,Tabula_Sapiens_metadata.csv
+Blood,memory b cell,TSP7,239,1,239,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,nk cell,TSP7,239,1,239,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,endothelial cell,TSP1,238,1,238,False,False,Tabula_Sapiens_metadata.csv
+Bladder,b cell,TSP2,235,1,235,False,False,Tabula_Sapiens_metadata.csv
+Blood,plasma cell,TSP7,235,1,235,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,innate lymphoid cell,TSP2,235,1,235,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,endothelial cell,TSP14,235,1,235,False,False,Tabula_Sapiens_metadata.csv
+Muscle,skeletal muscle satellite stem cell,TSP1,234,1,234,False,False,Tabula_Sapiens_metadata.csv
+Blood,naive b cell,TSP1,228,1,228,False,False,Tabula_Sapiens_metadata.csv
+Muscle,endothelial cell of vascular tree,TSP14,227,1,227,False,False,Tabula_Sapiens_metadata.csv
+Trachea,ciliated cell,TSP6,227,1,227,False,False,Tabula_Sapiens_metadata.csv
+Blood,classical monocyte,TSP8,225,1,225,False,False,Tabula_Sapiens_metadata.csv
+Liver,nk cell,TSP6,217,1,217,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,nk cell,TSP14,212,1,212,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,t cell,TSP2,212,1,212,False,False,Tabula_Sapiens_metadata.csv
+Prostate,hillock cell of prostate epithelium,TSP14,211,1,211,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,monocyte,TSP11,210,1,210,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,adventitial cell,TSP7,210,1,210,False,False,Tabula_Sapiens_metadata.csv
+Skin,t cell,TSP14,208,1,208,False,False,Tabula_Sapiens_metadata.csv
+Prostate,fibroblast,TSP8,207,1,207,False,False,Tabula_Sapiens_metadata.csv
+Blood,plasma cell,TSP14,206,1,206,False,False,Tabula_Sapiens_metadata.csv
+Mammary,macrophage,TSP4,206,1,206,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,plasma cell,TSP2,204,1,204,False,False,Tabula_Sapiens_metadata.csv
+Heart,fibroblast of cardiac tissue,TSP12,201,1,201,False,False,Tabula_Sapiens_metadata.csv
+Uterus,myometrial cell,TSP4,199,1,199,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,hematopoietic stem cell,TSP2,195,1,195,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,hematopoietic stem cell,TSP14,194,1,194,False,False,Tabula_Sapiens_metadata.csv
+Lung,pericyte cell,TSP2,192,1,192,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,myoepithelial cell,TSP14,192,1,192,False,False,Tabula_Sapiens_metadata.csv
+Trachea,endothelial cell,TSP6,192,1,192,False,False,Tabula_Sapiens_metadata.csv
+Heart,smooth muscle cell,TSP12,191,1,191,False,False,Tabula_Sapiens_metadata.csv
+Lung,basophil,TSP2,191,1,191,False,False,Tabula_Sapiens_metadata.csv
+Spleen,"naive thymus-derived cd4-positive, alpha-beta t cell",TSP2,189,1,189,False,False,Tabula_Sapiens_metadata.csv
+Skin,"cd4-positive, alpha-beta memory t cell",TSP14,186,1,186,False,False,Tabula_Sapiens_metadata.csv
+Spleen,nk cell,TSP2,186,1,186,False,False,Tabula_Sapiens_metadata.csv
+Kidney,"cd8-positive, alpha-beta t cell",TSP2,183,1,183,False,False,Tabula_Sapiens_metadata.csv
+Eye,radial glial cell,TSP15,180,1,180,False,False,Tabula_Sapiens_metadata.csv
+Mammary,plasma cell,TSP4,180,1,180,False,False,Tabula_Sapiens_metadata.csv
+Thymus,endothelial cell of artery,TSP2,179,1,179,False,False,Tabula_Sapiens_metadata.csv
+Bladder,pericyte cell,TSP2,178,1,178,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,regulatory t cell,TSP7,178,1,178,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,myeloid progenitor,TSP14,177,1,177,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,paneth cell of epithelium of small intestine,TSP14,177,1,177,False,False,Tabula_Sapiens_metadata.csv
+Skin,nkt cell,TSP10,175,1,175,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd8-positive, alpha-beta t cell",TSP7,174,1,174,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,nk cell,TSP2,173,1,173,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,nk cell,TSP7,173,1,173,False,False,Tabula_Sapiens_metadata.csv
+Skin,nkt cell,TSP14,169,1,169,False,False,Tabula_Sapiens_metadata.csv
+Skin,nk cell,TSP10,168,1,168,False,False,Tabula_Sapiens_metadata.csv
+Bladder,pericyte cell,TSP14,167,1,167,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,intermediate monocyte,TSP2,165,1,165,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,memory b cell,TSP14,160,1,160,False,False,Tabula_Sapiens_metadata.csv
+Mammary,endothelial cell of artery,TSP4,159,1,159,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,macrophage,TSP2,156,1,156,False,False,Tabula_Sapiens_metadata.csv
+Spleen,endothelial cell,TSP2,156,1,156,False,False,Tabula_Sapiens_metadata.csv
+Tongue,vein endothelial cell,TSP14,156,1,156,False,False,Tabula_Sapiens_metadata.csv
+Prostate,nkt cell,TSP8,155,1,155,False,False,Tabula_Sapiens_metadata.csv
+Trachea,secretory cell,TSP6,155,1,155,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,transit amplifying cell of large intestine,TSP2,152,1,152,False,False,Tabula_Sapiens_metadata.csv
+Lung,non-classical monocyte,TSP1,151,1,151,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd8-positive, alpha-beta t cell",TSP10,149,1,149,False,False,Tabula_Sapiens_metadata.csv
+Kidney,cd4-positive helper t cell,TSP2,149,1,149,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,nk cell,TSP2,148,1,148,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,intestinal tuft cell,TSP14,146,1,146,False,False,Tabula_Sapiens_metadata.csv
+Skin,"cd4-positive, alpha-beta memory t cell",TSP10,145,1,145,False,False,Tabula_Sapiens_metadata.csv
+Skin,muscle cell,TSP10,145,1,145,False,False,Tabula_Sapiens_metadata.csv
+Spleen,regulatory t cell,TSP14,145,1,145,False,False,Tabula_Sapiens_metadata.csv
+Bladder,smooth muscle cell,TSP2,144,1,144,False,False,Tabula_Sapiens_metadata.csv
+Blood,memory b cell,TSP1,144,1,144,False,False,Tabula_Sapiens_metadata.csv
+Lung,"cd4-positive, alpha-beta t cell",TSP1,144,1,144,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,t cell,TSP14,144,1,144,False,False,Tabula_Sapiens_metadata.csv
+Uterus,epithelial cell of uterus,TSP4,144,1,144,False,False,Tabula_Sapiens_metadata.csv
+Eye,corneal keratocyte,TSP5,143,1,143,False,False,Tabula_Sapiens_metadata.csv
+Muscle,fast muscle cell,TSP1,143,1,143,False,False,Tabula_Sapiens_metadata.csv
+Lung,type i pneumocyte,TSP1,142,1,142,False,False,Tabula_Sapiens_metadata.csv
+Lung,alveolar fibroblast,TSP2,140,1,140,False,False,Tabula_Sapiens_metadata.csv
+Thymus,macrophage,TSP2,140,1,140,False,False,Tabula_Sapiens_metadata.csv
+Thymus,medullary thymic epithelial cell,TSP14,140,1,140,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,plasma cell,TSP11,138,1,138,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,artery endothelial cell,TSP14,138,1,138,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd4-positive, alpha-beta memory t cell",TSP10,137,1,137,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,endothelial cell,TSP14,137,1,137,False,False,Tabula_Sapiens_metadata.csv
+Lung,neutrophil,TSP14,136,1,136,False,False,Tabula_Sapiens_metadata.csv
+Eye,lacrimal gland functional unit cell,TSP15,134,1,134,False,False,Tabula_Sapiens_metadata.csv
+Lung,cd4-positive alpha-beta t cell,TSP14,132,1,132,False,False,Tabula_Sapiens_metadata.csv
+Lung,"cd8-positive, alpha-beta t cell",TSP1,130,1,130,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,mature enterocyte,TSP2,130,1,130,False,False,Tabula_Sapiens_metadata.csv
+Trachea,t cell,TSP6,130,1,130,False,False,Tabula_Sapiens_metadata.csv
+Skin,macrophage,TSP14,128,1,128,False,False,Tabula_Sapiens_metadata.csv
+Spleen,endothelial cell,TSP14,128,1,128,False,False,Tabula_Sapiens_metadata.csv
+Tongue,fibroblast,TSP14,128,1,128,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,transit amplifying cell of small intestine,TSP14,127,1,127,False,False,Tabula_Sapiens_metadata.csv
+Liver,t cell,TSP14,126,1,126,False,False,Tabula_Sapiens_metadata.csv
+Spleen,erythrocyte,TSP14,126,1,126,False,False,Tabula_Sapiens_metadata.csv
+Spleen,"naive thymus-derived cd8-positive, alpha-beta t cell",TSP7,126,1,126,False,False,Tabula_Sapiens_metadata.csv
+Eye,dendritic cell,TSP15,124,1,124,False,False,Tabula_Sapiens_metadata.csv
+Eye,limbal stem cell,TSP15,124,1,124,False,False,Tabula_Sapiens_metadata.csv
+Lung,vein endothelial cell,TSP1,124,1,124,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,duct epithelial cell,TSP7,121,1,121,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd4-positive, alpha-beta memory t cell",TSP14,119,1,119,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,pericyte cell,TSP14,116,1,116,False,False,Tabula_Sapiens_metadata.csv
+Blood,nk cell,TSP1,115,1,115,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,intestinal crypt stem cell of large intestine,TSP14,114,1,114,False,False,Tabula_Sapiens_metadata.csv
+Prostate,endothelial cell,TSP14,114,1,114,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,macrophage,TSP7,113,1,113,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,adventitial cell,TSP14,113,1,113,False,False,Tabula_Sapiens_metadata.csv
+Skin,cd1c-positive myeloid dendritic cell,TSP10,110,1,110,False,False,Tabula_Sapiens_metadata.csv
+Trachea,plasma cell,TSP6,110,1,110,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,intestinal crypt stem cell,TSP2,109,1,109,False,False,Tabula_Sapiens_metadata.csv
+Bladder,vein endothelial cell,TSP2,108,1,108,False,False,Tabula_Sapiens_metadata.csv
+Liver,erythrocyte,TSP14,106,1,106,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,stromal cell,TSP14,106,1,106,False,False,Tabula_Sapiens_metadata.csv
+Muscle,tendon cell,TSP1,106,1,106,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,macrophage,TSP14,105,1,105,False,False,Tabula_Sapiens_metadata.csv
+Thymus,nk cell,TSP2,105,1,105,False,False,Tabula_Sapiens_metadata.csv
+Mammary,pericyte cell,TSP4,104,1,104,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,neutrophil,TSP14,103,1,103,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,classical monocyte,TSP7,102,1,102,False,False,Tabula_Sapiens_metadata.csv
+Blood,platelet,TSP7,100,1,100,False,False,Tabula_Sapiens_metadata.csv
+Eye,microglial cell,TSP5,100,1,100,False,False,Tabula_Sapiens_metadata.csv
+Prostate,basal cell of prostate epithelium,TSP14,100,1,100,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,monocyte,TSP7,100,1,100,False,False,Tabula_Sapiens_metadata.csv
+Blood,nk cell,TSP14,99,1,99,False,False,Tabula_Sapiens_metadata.csv
+Lung,capillary endothelial cell,TSP1,99,1,99,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,mast cell,TSP7,99,1,99,False,False,Tabula_Sapiens_metadata.csv
+Eye,endothelial cell,TSP15,98,1,98,False,False,Tabula_Sapiens_metadata.csv
+Kidney,nk cell,TSP2,97,1,97,False,False,Tabula_Sapiens_metadata.csv
+Kidney,endothelial cell,TSP2,95,1,95,False,False,Tabula_Sapiens_metadata.csv
+Lung,alveolar fibroblast,TSP1,95,1,95,False,False,Tabula_Sapiens_metadata.csv
+Spleen,intermediate monocyte,TSP7,95,1,95,False,False,Tabula_Sapiens_metadata.csv
+Bladder,vein endothelial cell,TSP1,94,1,94,False,False,Tabula_Sapiens_metadata.csv
+Blood,"naive thymus-derived cd4-positive, alpha-beta t cell",TSP10,94,1,94,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,memory b cell,TSP2,94,1,94,False,False,Tabula_Sapiens_metadata.csv
+Lung,endothelial cell of artery,TSP2,94,1,94,False,False,Tabula_Sapiens_metadata.csv
+Lung,nk cell,TSP2,94,1,94,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,fibroblast,TSP2,93,1,93,False,False,Tabula_Sapiens_metadata.csv
+Uterus,pericyte cell,TSP4,93,1,93,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,"cd8-positive, alpha-beta t cell",TSP2,92,1,92,False,False,Tabula_Sapiens_metadata.csv
+Lung,plasma cell,TSP2,91,1,91,False,False,Tabula_Sapiens_metadata.csv
+Bladder,myofibroblast cell,TSP14,89,1,89,False,False,Tabula_Sapiens_metadata.csv
+Blood,erythrocyte,TSP1,89,1,89,False,False,Tabula_Sapiens_metadata.csv
+Thymus,mature nk t cell,TSP2,89,1,89,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,endothelial cell,TSP7,88,1,88,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,fibroblast,TSP14,88,1,88,False,False,Tabula_Sapiens_metadata.csv
+Spleen,"naive thymus-derived cd8-positive, alpha-beta t cell",TSP14,88,1,88,False,False,Tabula_Sapiens_metadata.csv
+Thymus,monocyte,TSP14,88,1,88,False,False,Tabula_Sapiens_metadata.csv
+Tongue,fibroblast,TSP7,88,1,88,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,erythroid progenitor,TSP11,87,1,87,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,ionocyte,TSP14,87,1,87,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,erythrocyte,TSP14,86,1,86,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,nk cell,TSP11,85,1,85,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,classical monocyte,TSP2,85,1,85,False,False,Tabula_Sapiens_metadata.csv
+Skin,"cd8-positive, alpha-beta cytotoxic t cell",TSP10,85,1,85,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,plasma cell,TSP14,84,1,84,False,False,Tabula_Sapiens_metadata.csv
+Eye,melanocyte,TSP15,84,1,84,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,neutrophil,TSP14,83,1,83,False,False,Tabula_Sapiens_metadata.csv
+Trachea,goblet cell,TSP2,83,1,83,False,False,Tabula_Sapiens_metadata.csv
+Trachea,smooth muscle cell,TSP6,83,1,83,False,False,Tabula_Sapiens_metadata.csv
+Uterus,endothelial cell of lymphatic vessel,TSP4,83,1,83,False,False,Tabula_Sapiens_metadata.csv
+Blood,platelet,TSP14,82,1,82,False,False,Tabula_Sapiens_metadata.csv
+Eye,macrophage,TSP15,81,1,81,False,False,Tabula_Sapiens_metadata.csv
+Blood,memory b cell,TSP2,80,1,80,False,False,Tabula_Sapiens_metadata.csv
+Liver,endothelial cell of hepatic sinusoid,TSP14,80,1,80,False,False,Tabula_Sapiens_metadata.csv
+Lung,cd8-positive alpha-beta t cell,TSP14,80,1,80,False,False,Tabula_Sapiens_metadata.csv
+Thymus,nk cell,TSP14,80,1,80,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd8-positive, alpha-beta cytokine secreting effector t cell",TSP10,79,1,79,False,False,Tabula_Sapiens_metadata.csv
+Eye,fibroblast,TSP15,79,1,79,False,False,Tabula_Sapiens_metadata.csv
+Muscle,t cell,TSP14,79,1,79,False,False,Tabula_Sapiens_metadata.csv
+Skin,regulatory t cell,TSP14,79,1,79,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,nk cell,TSP14,78,1,78,False,False,Tabula_Sapiens_metadata.csv
+Spleen,naive b cell,TSP14,78,1,78,False,False,Tabula_Sapiens_metadata.csv
+Tongue,capillary endothelial cell,TSP14,78,1,78,False,False,Tabula_Sapiens_metadata.csv
+Bladder,smooth muscle cell,TSP1,77,1,77,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,b cell,TSP2,77,1,77,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,nk cell,TSP2,76,1,76,False,False,Tabula_Sapiens_metadata.csv
+Eye,t cell,TSP5,75,1,75,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,intermediate monocyte,TSP7,75,1,75,False,False,Tabula_Sapiens_metadata.csv
+Spleen,regulatory t cell,TSP7,75,1,75,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,myeloid progenitor,TSP2,74,1,74,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,neutrophil,TSP14,73,1,73,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,pancreatic beta cell,TSP1,73,1,73,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,b cell,TSP7,73,1,73,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,intestinal crypt stem cell of small intestine,TSP14,71,1,71,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,transit amplifying cell of small intestine,TSP2,70,1,70,False,False,Tabula_Sapiens_metadata.csv
+Mammary,vascular associated smooth muscle cell,TSP4,69,1,69,False,False,Tabula_Sapiens_metadata.csv
+Skin,nk cell,TSP14,69,1,69,False,False,Tabula_Sapiens_metadata.csv
+Trachea,secretory cell,TSP2,69,1,69,False,False,Tabula_Sapiens_metadata.csv
+Muscle,macrophage,TSP1,68,1,68,False,False,Tabula_Sapiens_metadata.csv
+Lung,endothelial cell of artery,TSP1,67,1,67,False,False,Tabula_Sapiens_metadata.csv
+Skin,mast cell,TSP14,67,1,67,False,False,Tabula_Sapiens_metadata.csv
+Liver,fibroblast,TSP6,66,1,66,False,False,Tabula_Sapiens_metadata.csv
+Spleen,innate lymphoid cell,TSP14,66,1,66,False,False,Tabula_Sapiens_metadata.csv
+Thymus,fast muscle cell,TSP2,66,1,66,False,False,Tabula_Sapiens_metadata.csv
+Uterus,epithelial cell,TSP4,66,1,66,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,mast cell,TSP14,65,1,65,False,False,Tabula_Sapiens_metadata.csv
+Trachea,"cd4-positive, alpha-beta t cell",TSP6,65,1,65,False,False,Tabula_Sapiens_metadata.csv
+Trachea,tracheal goblet cell,TSP6,65,1,65,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,neutrophil,TSP14,64,1,64,False,False,Tabula_Sapiens_metadata.csv
+Bladder,smooth muscle cell,TSP14,63,1,63,False,False,Tabula_Sapiens_metadata.csv
+Eye,microglial cell,TSP15,63,1,63,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,plasma cell,TSP9,63,1,63,False,False,Tabula_Sapiens_metadata.csv
+Lung,b cell,TSP1,62,1,62,False,False,Tabula_Sapiens_metadata.csv
+Lung,type i pneumocyte,TSP2,62,1,62,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,intestinal crypt stem cell,TSP2,62,1,62,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,goblet cell,TSP2,61,1,61,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,monocyte,TSP14,61,1,61,False,False,Tabula_Sapiens_metadata.csv
+Thymus,plasma cell,TSP2,61,1,61,False,False,Tabula_Sapiens_metadata.csv
+Tongue,vein endothelial cell,TSP7,61,1,61,False,False,Tabula_Sapiens_metadata.csv
+Trachea,mast cell,TSP6,61,1,61,False,False,Tabula_Sapiens_metadata.csv
+Liver,hepatocyte,TSP6,60,1,60,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,macrophage,TSP2,60,1,60,False,False,Tabula_Sapiens_metadata.csv
+Prostate,luminal cell of prostate epithelium,TSP8,60,1,60,False,False,Tabula_Sapiens_metadata.csv
+Skin,"naive thymus-derived cd8-positive, alpha-beta t cell",TSP10,60,1,60,False,False,Tabula_Sapiens_metadata.csv
+Tongue,pericyte cell,TSP7,60,1,60,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,mast cell,TSP2,60,1,60,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,granulocyte,TSP11,59,1,59,False,False,Tabula_Sapiens_metadata.csv
+Eye,melanocyte,TSP5,59,1,59,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,intermediate monocyte,TSP14,59,1,59,False,False,Tabula_Sapiens_metadata.csv
+Skin,epithelial cell,TSP10,59,1,59,False,False,Tabula_Sapiens_metadata.csv
+Eye,muller cell,TSP5,57,1,57,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,paneth cell of epithelium of large intestine,TSP2,57,1,57,False,False,Tabula_Sapiens_metadata.csv
+Muscle,"cd4-positive, alpha-beta t cell",TSP14,57,1,57,False,False,Tabula_Sapiens_metadata.csv
+Muscle,slow muscle cell,TSP1,57,1,57,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,endothelial cell of lymphatic vessel,TSP7,57,1,57,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,cd1c-positive myeloid dendritic cell,TSP7,56,1,56,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,classical monocyte,TSP14,56,1,56,False,False,Tabula_Sapiens_metadata.csv
+Bladder,capillary endothelial cell,TSP1,55,1,55,False,False,Tabula_Sapiens_metadata.csv
+Muscle,endothelial cell of artery,TSP2,55,1,55,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,naive b cell,TSP2,53,1,53,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,mature nk t cell,TSP2,53,1,53,False,False,Tabula_Sapiens_metadata.csv
+Eye,epithelial cell of lacrimal sac,TSP5,52,1,52,False,False,Tabula_Sapiens_metadata.csv
+Eye,limbal stromal cell,TSP15,52,1,52,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,transit amplifying cell of large intestine,TSP14,52,1,52,False,False,Tabula_Sapiens_metadata.csv
+Prostate,erythroid progenitor,TSP8,52,1,52,False,False,Tabula_Sapiens_metadata.csv
+Tongue,tongue muscle cell,TSP14,52,1,52,False,False,Tabula_Sapiens_metadata.csv
+Trachea,mucus secreting cell,TSP6,50,1,50,False,False,Tabula_Sapiens_metadata.csv
+Uterus,nk cell,TSP4,49,1,49,False,False,Tabula_Sapiens_metadata.csv
+Eye,ocular surface cell,TSP15,48,1,48,False,False,Tabula_Sapiens_metadata.csv
+Heart,macrophage,TSP12,48,1,48,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,goblet cell,TSP2,48,1,48,False,False,Tabula_Sapiens_metadata.csv
+Blood,memory b cell,TSP8,47,1,47,False,False,Tabula_Sapiens_metadata.csv
+Eye,t cell,TSP15,47,1,47,False,False,Tabula_Sapiens_metadata.csv
+Lung,bronchial vessel endothelial cell,TSP14,47,1,47,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,cd141-positive myeloid dendritic cell,TSP2,47,1,47,False,False,Tabula_Sapiens_metadata.csv
+Muscle,tendon cell,TSP14,47,1,47,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,fibroblast,TSP9,47,1,47,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,nk cell,TSP9,47,1,47,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,erythrocyte,TSP2,47,1,47,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,hematopoietic stem cell,TSP11,46,1,46,False,False,Tabula_Sapiens_metadata.csv
+Eye,retinal pigment epithelial cell,TSP5,46,1,46,False,False,Tabula_Sapiens_metadata.csv
+Lung,club cell,TSP1,46,1,46,False,False,Tabula_Sapiens_metadata.csv
+Muscle,"cd8-positive, alpha-beta t cell",TSP14,46,1,46,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,pancreatic alpha cell,TSP1,46,1,46,False,False,Tabula_Sapiens_metadata.csv
+Bladder,endothelial cell of lymphatic vessel,TSP1,45,1,45,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,salivary gland cell,TSP14,45,1,45,False,False,Tabula_Sapiens_metadata.csv
+Skin,regulatory t cell,TSP10,45,1,45,False,False,Tabula_Sapiens_metadata.csv
+Spleen,hematopoietic stem cell,TSP14,45,1,45,False,False,Tabula_Sapiens_metadata.csv
+Eye,adipocyte,TSP15,44,1,44,False,False,Tabula_Sapiens_metadata.csv
+Muscle,fast muscle cell,TSP14,44,1,44,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,lymphatic endothelial cell,TSP14,44,1,44,False,False,Tabula_Sapiens_metadata.csv
+Eye,corneal epithelial cell,TSP5,43,1,43,False,False,Tabula_Sapiens_metadata.csv
+Muscle,endothelial cell of artery,TSP1,43,1,43,False,False,Tabula_Sapiens_metadata.csv
+Muscle,smooth muscle cell,TSP14,43,1,43,False,False,Tabula_Sapiens_metadata.csv
+Lung,bronchial smooth muscle cell,TSP2,42,1,42,False,False,Tabula_Sapiens_metadata.csv
+Skin,"cd8-positive, alpha-beta cytotoxic t cell",TSP14,42,1,42,False,False,Tabula_Sapiens_metadata.csv
+Skin,melanocyte,TSP10,42,1,42,False,False,Tabula_Sapiens_metadata.csv
+Skin,"naive thymus-derived cd4-positive, alpha-beta t cell",TSP14,42,1,42,False,False,Tabula_Sapiens_metadata.csv
+Thymus,immature natural killer cell,TSP2,42,1,42,False,False,Tabula_Sapiens_metadata.csv
+Eye,plasma cell,TSP15,41,1,41,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,"cd8-positive, alpha-beta t cell",TSP2,41,1,41,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,intestinal enteroendocrine cell,TSP2,41,1,41,False,False,Tabula_Sapiens_metadata.csv
+Spleen,"cd8-positive, alpha-beta t cell",TSP2,41,1,41,False,False,Tabula_Sapiens_metadata.csv
+Lung,basal cell,TSP1,39,1,39,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,duodenum glandular cell,TSP2,39,1,39,False,False,Tabula_Sapiens_metadata.csv
+Thymus,erythrocyte,TSP14,39,1,39,False,False,Tabula_Sapiens_metadata.csv
+Bladder,mast cell,TSP14,38,1,38,False,False,Tabula_Sapiens_metadata.csv
+Eye,b cell,TSP15,38,1,38,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,mast cell,TSP14,38,1,38,False,False,Tabula_Sapiens_metadata.csv
+Lung,dendritic cell,TSP2,38,1,38,False,False,Tabula_Sapiens_metadata.csv
+Eye,b cell,TSP5,37,1,37,False,False,Tabula_Sapiens_metadata.csv
+Lung,adventitial cell,TSP1,37,1,37,False,False,Tabula_Sapiens_metadata.csv
+Muscle,endothelial cell of lymphatic vessel,TSP2,37,1,37,False,False,Tabula_Sapiens_metadata.csv
+Spleen,plasmacytoid dendritic cell,TSP14,37,1,37,False,False,Tabula_Sapiens_metadata.csv
+Lung,vascular associated smooth muscle cell,TSP2,36,1,36,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,intestinal enteroendocrine cell,TSP2,35,1,35,False,False,Tabula_Sapiens_metadata.csv
+Lung,vascular associated smooth muscle cell,TSP1,35,1,35,False,False,Tabula_Sapiens_metadata.csv
+Thymus,dendritic cell,TSP2,35,1,35,False,False,Tabula_Sapiens_metadata.csv
+Trachea,ciliated cell,TSP2,35,1,35,False,False,Tabula_Sapiens_metadata.csv
+Trachea,serous cell of epithelium of trachea,TSP6,35,1,35,False,False,Tabula_Sapiens_metadata.csv
+Blood,type i nk t cell,TSP10,34,1,34,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,memory b cell,TSP11,34,1,34,False,False,Tabula_Sapiens_metadata.csv
+Lung,capillary aerocyte,TSP1,34,1,34,False,False,Tabula_Sapiens_metadata.csv
+Lung,plasma cell,TSP1,34,1,34,False,False,Tabula_Sapiens_metadata.csv
+Prostate,erythroid progenitor,TSP14,34,1,34,False,False,Tabula_Sapiens_metadata.csv
+Tongue,pericyte cell,TSP14,34,1,34,False,False,Tabula_Sapiens_metadata.csv
+Blood,plasma cell,TSP10,33,1,33,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,cd141-positive myeloid dendritic cell,TSP14,33,1,33,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,myeloid cell,TSP1,33,1,33,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,pancreatic stellate cell,TSP1,33,1,33,False,False,Tabula_Sapiens_metadata.csv
+Trachea,endothelial cell,TSP2,33,1,33,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,mast cell,TSP14,33,1,33,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,naive b cell,TSP11,32,1,32,False,False,Tabula_Sapiens_metadata.csv
+Liver,liver dendritic cell,TSP6,32,1,32,False,False,Tabula_Sapiens_metadata.csv
+Mammary,b cell,TSP4,32,1,32,False,False,Tabula_Sapiens_metadata.csv
+Muscle,endothelial cell of artery,TSP14,32,1,32,False,False,Tabula_Sapiens_metadata.csv
+Spleen,cd141-positive myeloid dendritic cell,TSP2,32,1,32,False,False,Tabula_Sapiens_metadata.csv
+Thymus,dn4 thymocyte,TSP14,32,1,32,False,False,Tabula_Sapiens_metadata.csv
+Tongue,endothelial cell of artery,TSP14,32,1,32,False,False,Tabula_Sapiens_metadata.csv
+Blood,t cell,TSP7,31,1,31,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,gut endothelial cell,TSP14,31,1,31,False,False,Tabula_Sapiens_metadata.csv
+Liver,intrahepatic cholangiocyte,TSP14,31,1,31,False,False,Tabula_Sapiens_metadata.csv
+Muscle,mature nk t cell,TSP1,31,1,31,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,basal cell,TSP7,31,1,31,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,gut endothelial cell,TSP2,31,1,31,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,hematopoietic stem cell,TSP7,30,1,30,False,False,Tabula_Sapiens_metadata.csv
+Mammary,endothelial cell of lymphatic vessel,TSP4,30,1,30,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,b cell,TSP1,30,1,30,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,pericyte cell,TSP7,30,1,30,False,False,Tabula_Sapiens_metadata.csv
+Spleen,intermediate monocyte,TSP14,30,1,30,False,False,Tabula_Sapiens_metadata.csv
+Muscle,slow muscle cell,TSP14,29,1,29,False,False,Tabula_Sapiens_metadata.csv
+Skin,cd4-positive helper t cell,TSP10,29,1,29,False,False,Tabula_Sapiens_metadata.csv
+Uterus,ciliated epithelial cell,TSP4,29,1,29,False,False,Tabula_Sapiens_metadata.csv
+Eye,dendritic cell,TSP5,28,1,28,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,b cell,TSP2,28,1,28,False,False,Tabula_Sapiens_metadata.csv
+Skin,"naive thymus-derived cd4-positive, alpha-beta t cell",TSP10,28,1,28,False,False,Tabula_Sapiens_metadata.csv
+Spleen,hematopoietic stem cell,TSP7,28,1,28,False,False,Tabula_Sapiens_metadata.csv
+Skin,cd4-positive helper t cell,TSP14,27,1,27,False,False,Tabula_Sapiens_metadata.csv
+Spleen,innate lymphoid cell,TSP2,27,1,27,False,False,Tabula_Sapiens_metadata.csv
+Blood,naive b cell,TSP8,26,1,26,False,False,Tabula_Sapiens_metadata.csv
+Lung,nk cell,TSP14,26,1,26,False,False,Tabula_Sapiens_metadata.csv
+Muscle,tendon cell,TSP2,26,1,26,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,epithelial cell,TSP2,26,1,26,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,nk cell,TSP14,26,1,26,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,plasma cell,TSP2,26,1,26,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd4-positive, alpha-beta memory t cell",TSP8,25,1,25,False,False,Tabula_Sapiens_metadata.csv
+Eye,monocyte,TSP5,25,1,25,False,False,Tabula_Sapiens_metadata.csv
+Lung,adventitial cell,TSP14,25,1,25,False,False,Tabula_Sapiens_metadata.csv
+Lung,bronchial smooth muscle cell,TSP1,25,1,25,False,False,Tabula_Sapiens_metadata.csv
+Lung,smooth muscle cell,TSP14,25,1,25,False,False,Tabula_Sapiens_metadata.csv
+Muscle,slow muscle cell,TSP2,25,1,25,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,b cell,TSP9,25,1,25,False,False,Tabula_Sapiens_metadata.csv
+Blood,type i nk t cell,TSP8,24,1,24,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,neutrophil,TSP7,24,1,24,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,fibroblast,TSP2,24,1,24,False,False,Tabula_Sapiens_metadata.csv
+Spleen,cd1c-positive myeloid dendritic cell,TSP14,24,1,24,False,False,Tabula_Sapiens_metadata.csv
+Spleen,neutrophil,TSP2,24,1,24,False,False,Tabula_Sapiens_metadata.csv
+Bladder,nk cell,TSP14,23,1,23,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd8-positive, alpha-beta cytokine secreting effector t cell",TSP14,23,1,23,False,False,Tabula_Sapiens_metadata.csv
+Blood,hematopoietic stem cell,TSP7,23,1,23,False,False,Tabula_Sapiens_metadata.csv
+Blood,"naive thymus-derived cd4-positive, alpha-beta t cell",TSP14,23,1,23,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,t cell,TSP1,23,1,23,False,False,Tabula_Sapiens_metadata.csv
+Thymus,medullary thymic epithelial cell,TSP2,23,1,23,False,False,Tabula_Sapiens_metadata.csv
+Tongue,endothelial cell of lymphatic vessel,TSP14,23,1,23,False,False,Tabula_Sapiens_metadata.csv
+Eye,retinal blood vessel endothelial cell,TSP5,22,1,22,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,gut endothelial cell,TSP2,22,1,22,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,neutrophil,TSP14,22,1,22,False,False,Tabula_Sapiens_metadata.csv
+Muscle,endothelial cell of lymphatic vessel,TSP14,22,1,22,False,False,Tabula_Sapiens_metadata.csv
+Skin,"naive thymus-derived cd8-positive, alpha-beta t cell",TSP14,22,1,22,False,False,Tabula_Sapiens_metadata.csv
+Spleen,cd1c-positive myeloid dendritic cell,TSP2,22,1,22,False,False,Tabula_Sapiens_metadata.csv
+Spleen,erythrocyte,TSP2,22,1,22,False,False,Tabula_Sapiens_metadata.csv
+Tongue,capillary endothelial cell,TSP7,22,1,22,False,False,Tabula_Sapiens_metadata.csv
+Blood,platelet,TSP10,21,1,21,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,erythrocyte,TSP14,21,1,21,False,False,Tabula_Sapiens_metadata.csv
+Skin,cd1c-positive myeloid dendritic cell,TSP14,21,1,21,False,False,Tabula_Sapiens_metadata.csv
+Spleen,innate lymphoid cell,TSP7,21,1,21,False,False,Tabula_Sapiens_metadata.csv
+Lung,b cell,TSP2,20,1,20,False,False,Tabula_Sapiens_metadata.csv
+Lung,lung microvascular endothelial cell,TSP1,20,1,20,False,False,Tabula_Sapiens_metadata.csv
+Tongue,endothelial cell of lymphatic vessel,TSP7,20,1,20,False,False,Tabula_Sapiens_metadata.csv
+Eye,erythroid lineage cell,TSP15,19,1,19,False,False,Tabula_Sapiens_metadata.csv
+Eye,limbal stromal cell,TSP5,19,1,19,False,False,Tabula_Sapiens_metadata.csv
+Eye,macrophage,TSP5,19,1,19,False,False,Tabula_Sapiens_metadata.csv
+Fat,nk cell,TSP14,19,1,19,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,intestinal enteroendocrine cell,TSP14,19,1,19,False,False,Tabula_Sapiens_metadata.csv
+Lung,pulmonary ionocyte,TSP2,19,1,19,False,False,Tabula_Sapiens_metadata.csv
+Lung,endothelial cell of lymphatic vessel,TSP1,18,1,18,False,False,Tabula_Sapiens_metadata.csv
+Lung,endothelial cell of lymphatic vessel,TSP2,18,1,18,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,non-classical monocyte,TSP14,18,1,18,False,False,Tabula_Sapiens_metadata.csv
+Bladder,plasmacytoid dendritic cell,TSP1,17,1,17,False,False,Tabula_Sapiens_metadata.csv
+Eye,retinal bipolar neuron,TSP5,17,1,17,False,False,Tabula_Sapiens_metadata.csv
+Lung,plasmacytoid dendritic cell,TSP1,17,1,17,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,cd1c-positive myeloid dendritic cell,TSP2,17,1,17,False,False,Tabula_Sapiens_metadata.csv
+Skin,langerhans cell,TSP14,17,1,17,False,False,Tabula_Sapiens_metadata.csv
+Spleen,regulatory t cell,TSP2,17,1,17,False,False,Tabula_Sapiens_metadata.csv
+Uterus,immune cell,TSP4,17,1,17,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,erythrocyte,TSP14,17,1,17,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd8-positive, alpha-beta t cell",TSP14,16,1,16,False,False,Tabula_Sapiens_metadata.csv
+Blood,hematopoietic stem cell,TSP2,16,1,16,False,False,Tabula_Sapiens_metadata.csv
+Eye,limbal stem cell,TSP5,16,1,16,False,False,Tabula_Sapiens_metadata.csv
+Eye,retinal bipolar neuron,TSP15,16,1,16,False,False,Tabula_Sapiens_metadata.csv
+Liver,plasma cell,TSP6,16,1,16,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,mast cell,TSP2,16,1,16,False,False,Tabula_Sapiens_metadata.csv
+Muscle,"cd4-positive, alpha-beta t cell",TSP1,16,1,16,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,pancreatic beta cell,TSP9,16,1,16,False,False,Tabula_Sapiens_metadata.csv
+Prostate,fibroblast,TSP14,16,1,16,False,False,Tabula_Sapiens_metadata.csv
+Prostate,neutrophil,TSP14,16,1,16,False,False,Tabula_Sapiens_metadata.csv
+Spleen,erythrocyte,TSP7,16,1,16,False,False,Tabula_Sapiens_metadata.csv
+Eye,ciliary body,TSP15,15,1,15,False,False,Tabula_Sapiens_metadata.csv
+Eye,monocyte,TSP15,15,1,15,False,False,Tabula_Sapiens_metadata.csv
+Liver,plasma cell,TSP14,15,1,15,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,cd141-positive myeloid dendritic cell,TSP7,15,1,15,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,mast cell,TSP14,15,1,15,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,mature conventional dendritic cell,TSP14,15,1,15,False,False,Tabula_Sapiens_metadata.csv
+Skin,plasma cell,TSP14,15,1,15,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,gut endothelial cell,TSP14,15,1,15,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,endothelial cell,TSP14,15,1,15,False,False,Tabula_Sapiens_metadata.csv
+Bladder,nk cell,TSP1,14,1,14,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd8-positive, alpha-beta cytokine secreting effector t cell",TSP8,14,1,14,False,False,Tabula_Sapiens_metadata.csv
+Eye,radial glial cell,TSP5,14,1,14,False,False,Tabula_Sapiens_metadata.csv
+Fat,plasma cell,TSP10,14,1,14,False,False,Tabula_Sapiens_metadata.csv
+Liver,nk cell,TSP14,14,1,14,False,False,Tabula_Sapiens_metadata.csv
+Mammary,mast cell,TSP4,14,1,14,False,False,Tabula_Sapiens_metadata.csv
+Muscle,fast muscle cell,TSP2,14,1,14,False,False,Tabula_Sapiens_metadata.csv
+Skin,langerhans cell,TSP10,14,1,14,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,intestinal tuft cell,TSP2,14,1,14,False,False,Tabula_Sapiens_metadata.csv
+Spleen,cd141-positive myeloid dendritic cell,TSP7,14,1,14,False,False,Tabula_Sapiens_metadata.csv
+Thymus,endothelial cell of lymphatic vessel,TSP2,14,1,14,False,False,Tabula_Sapiens_metadata.csv
+Blood,"cd8-positive, alpha-beta t cell",TSP8,13,1,13,False,False,Tabula_Sapiens_metadata.csv
+Eye,fibroblast,TSP5,13,1,13,False,False,Tabula_Sapiens_metadata.csv
+Liver,t cell,TSP6,13,1,13,False,False,Tabula_Sapiens_metadata.csv
+Muscle,erythrocyte,TSP2,13,1,13,False,False,Tabula_Sapiens_metadata.csv
+Skin,smooth muscle cell,TSP14,13,1,13,False,False,Tabula_Sapiens_metadata.csv
+Trachea,macrophage,TSP2,13,1,13,False,False,Tabula_Sapiens_metadata.csv
+Bladder,vein endothelial cell,TSP14,12,1,12,False,False,Tabula_Sapiens_metadata.csv
+Blood,hematopoietic stem cell,TSP14,12,1,12,False,False,Tabula_Sapiens_metadata.csv
+Large_Intestine,intestinal tuft cell,TSP14,12,1,12,False,False,Tabula_Sapiens_metadata.csv
+Lung,adventitial cell,TSP2,12,1,12,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,neutrophil,TSP7,12,1,12,False,False,Tabula_Sapiens_metadata.csv
+Small_Intestine,intestinal enteroendocrine cell,TSP14,12,1,12,False,False,Tabula_Sapiens_metadata.csv
+Trachea,ionocyte,TSP6,12,1,12,False,False,Tabula_Sapiens_metadata.csv
+Bladder,capillary endothelial cell,TSP14,11,1,11,False,False,Tabula_Sapiens_metadata.csv
+Blood,hematopoietic stem cell,TSP10,11,1,11,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,naive b cell,TSP14,11,1,11,False,False,Tabula_Sapiens_metadata.csv
+Fat,mesenchymal stem cell,TSP10,11,1,11,False,False,Tabula_Sapiens_metadata.csv
+Fat,smooth muscle cell,TSP14,11,1,11,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,cd1c-positive myeloid dendritic cell,TSP14,11,1,11,False,False,Tabula_Sapiens_metadata.csv
+Muscle,mesothelial cell,TSP14,11,1,11,False,False,Tabula_Sapiens_metadata.csv
+Prostate,sperm,TSP14,11,1,11,False,False,Tabula_Sapiens_metadata.csv
+Thymus,mesothelial cell,TSP2,11,1,11,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,b cell,TSP14,11,1,11,False,False,Tabula_Sapiens_metadata.csv
+Bladder,capillary endothelial cell,TSP2,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Blood,basophil,TSP10,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Blood,memory b cell,TSP14,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Blood,nk cell,TSP8,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Blood,plasma cell,TSP8,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Fat,plasma cell,TSP14,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Lung,mesothelial cell,TSP1,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,non-classical monocyte,TSP7,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Mammary,nk cell,TSP4,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Skin,cell of skeletal muscle,TSP14,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Spleen,platelet,TSP14,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Thymus,mast cell,TSP2,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Tongue,schwann cell,TSP14,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Uterus,b cell,TSP4,10,1,10,False,False,Tabula_Sapiens_metadata.csv
+Blood,basophil,TSP14,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Blood,plasmacytoid dendritic cell,TSP7,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Blood,type i nk t cell,TSP14,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Eye,"cd4-positive, alpha-beta t cell",TSP15,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Lung,fibroblast,TSP2,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,endothelial cell,TSP2,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Muscle,endothelial cell of lymphatic vessel,TSP1,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Muscle,mature nk t cell,TSP14,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,pancreatic delta cell,TSP1,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Prostate,mast cell,TSP14,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,"cd8-positive, alpha-beta t cell",TSP7,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,b cell,TSP2,9,1,9,False,False,Tabula_Sapiens_metadata.csv
+Eye,erythroid lineage cell,TSP5,8,1,8,False,False,Tabula_Sapiens_metadata.csv
+Lung,myofibroblast cell,TSP2,8,1,8,False,False,Tabula_Sapiens_metadata.csv
+Lung,respiratory mucous cell,TSP14,8,1,8,False,False,Tabula_Sapiens_metadata.csv
+Muscle,t cell,TSP1,8,1,8,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,b cell,TSP14,8,1,8,False,False,Tabula_Sapiens_metadata.csv
+Spleen,platelet,TSP7,8,1,8,False,False,Tabula_Sapiens_metadata.csv
+Blood,basophil,TSP7,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Blood,cd141-positive myeloid dendritic cell,TSP7,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Blood,plasmablast,TSP1,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,nampt neutrophil,TSP11,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Eye,lacrimal gland functional unit cell,TSP5,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Liver,intrahepatic cholangiocyte,TSP6,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Liver,monocyte,TSP14,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Lung,macrophage,TSP14,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Lung,serous cell of epithelium of bronchus,TSP2,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Muscle,mast cell,TSP2,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,plasma cell,TSP7,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Skin,naive b cell,TSP10,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Skin,plasma cell,TSP10,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Tongue,endothelial cell of artery,TSP7,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Vasculature,plasma cell,TSP14,7,1,7,False,False,Tabula_Sapiens_metadata.csv
+Bladder,endothelial cell of lymphatic vessel,TSP2,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Blood,"naive thymus-derived cd4-positive, alpha-beta t cell",TSP8,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Eye,ocular surface cell,TSP5,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Liver,fibroblast,TSP14,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Lung,mesothelial cell,TSP2,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Lung,nk cell,TSP1,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Lung,serous cell of epithelium of bronchus,TSP1,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,plasmacytoid dendritic cell,TSP7,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,regulatory t cell,TSP2,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Muscle,"cd4-positive, alpha-beta t cell",TSP2,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Muscle,mast cell,TSP1,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,t cell,TSP7,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Skin,cd141-positive myeloid dendritic cell,TSP14,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Thymus,erythrocyte,TSP2,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Trachea,"double-positive, alpha-beta thymocyte",TSP6,6,1,6,False,False,Tabula_Sapiens_metadata.csv
+Blood,cd141-positive myeloid dendritic cell,TSP10,5,1,5,False,False,Tabula_Sapiens_metadata.csv
+Blood,naive b cell,TSP14,5,1,5,False,False,Tabula_Sapiens_metadata.csv
+Blood,nampt neutrophil,TSP2,5,1,5,False,False,Tabula_Sapiens_metadata.csv
+Blood,non-classical monocyte,TSP7,5,1,5,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,cd24 neutrophil,TSP11,5,1,5,False,False,Tabula_Sapiens_metadata.csv
+Eye,retinal ganglion cell,TSP15,5,1,5,False,False,Tabula_Sapiens_metadata.csv
+Fat,smooth muscle cell,TSP10,5,1,5,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,stromal cell,TSP7,5,1,5,False,False,Tabula_Sapiens_metadata.csv
+Skin,cd141-positive myeloid dendritic cell,TSP10,5,1,5,False,False,Tabula_Sapiens_metadata.csv
+Skin,epithelial cell,TSP14,5,1,5,False,False,Tabula_Sapiens_metadata.csv
+Trachea,plasma cell,TSP2,5,1,5,False,False,Tabula_Sapiens_metadata.csv
+Eye,"cd4-positive, alpha-beta t cell",TSP5,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Eye,limbal stem cell,TSP3,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,endothelial cell,TSP7,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,hematopoietic stem cell,TSP14,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Muscle,erythrocyte,TSP14,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Muscle,mast cell,TSP14,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Muscle,mature nk t cell,TSP2,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,cd4-positive helper t cell,TSP14,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,memory b cell,TSP14,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Salivary_Gland,myoepithelial cell,TSP7,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Skin,memory b cell,TSP10,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Tongue,tongue muscle cell,TSP7,4,1,4,False,False,Tabula_Sapiens_metadata.csv
+Blood,basophil,TSP8,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Blood,non-classical monocyte,TSP10,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Blood,plasmablast,TSP2,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,macrophage,TSP11,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,myeloid progenitor,TSP11,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Eye,endothelial cell,TSP5,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Eye,mast cell,TSP15,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Eye,retina horizontal cell,TSP15,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Eye,retina horizontal cell,TSP5,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Fat,leucocyte,TSP14,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Lung,pericyte cell,TSP1,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,pancreatic pp cell,TSP1,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Skin,melanocyte,TSP14,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Thymus,myeloid dendritic cell,TSP14,3,1,3,False,False,Tabula_Sapiens_metadata.csv
+Bladder,b cell,TSP14,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Blood,cd141-positive myeloid dendritic cell,TSP14,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Blood,granulocyte,TSP2,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Blood,hematopoietic stem cell,TSP1,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Blood,myeloid progenitor,TSP2,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Eye,"cd8-positive, alpha-beta t cell",TSP5,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Eye,ciliary body,TSP5,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Eye,corneal keratocyte,TSP3,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Eye,plasma cell,TSP5,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Fat,leucocyte,TSP10,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Liver,macrophage,TSP14,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Liver,neutrophil,TSP14,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Liver,neutrophil,TSP6,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Lung,myofibroblast cell,TSP1,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Lung,neutrophil,TSP2,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Muscle,"cd8-positive, alpha-beta t cell",TSP1,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,mast cell,TSP9,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Spleen,cd1c-positive myeloid dendritic cell,TSP7,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Spleen,plasmacytoid dendritic cell,TSP2,2,1,2,False,False,Tabula_Sapiens_metadata.csv
+Bladder,endothelial cell of lymphatic vessel,TSP14,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Blood,cd141-positive myeloid dendritic cell,TSP8,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Blood,cd24 neutrophil,TSP1,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Blood,cd24 neutrophil,TSP2,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Blood,erythrocyte,TSP8,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Blood,hematopoietic stem cell,TSP8,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Blood,myeloid progenitor,TSP1,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Blood,nampt neutrophil,TSP1,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Blood,plasma cell,TSP2,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Blood,plasmacytoid dendritic cell,TSP10,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Blood,plasmacytoid dendritic cell,TSP14,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Blood,platelet,TSP8,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Bone_Marrow,cd24 neutrophil,TSP2,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Eye,"cd4-positive, alpha-beta t cell",TSP3,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Eye,"cd8-positive, alpha-beta t cell",TSP15,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Eye,limbal stromal cell,TSP3,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Eye,mast cell,TSP5,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Eye,monocyte,TSP3,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Eye,retinal blood vessel endothelial cell,TSP3,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Fat,mast cell,TSP10,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Fat,neutrophil,TSP10,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,erythrocyte,TSP7,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Lymph_Node,mature conventional dendritic cell,TSP7,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Muscle,erythrocyte,TSP1,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Pancreas,mast cell,TSP1,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Spleen,cd141-positive myeloid dendritic cell,TSP14,1,1,1,False,False,Tabula_Sapiens_metadata.csv
+Tongue,keratinocyte,TSP7,1,1,1,False,False,Tabula_Sapiens_metadata.csv

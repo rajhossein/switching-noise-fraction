@@ -1,0 +1,44 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# made by run_all.sh (bash run_all.sh clean removes them)
+output/
+run_all.log
+Tabula_Sapiens/analysis_TS/
+Tabula_Sapiens/analysis_TS_tertiles/
+Tabula_Muris_Senis/analysis_TMS/
+Tabula_Microcebus/analysis_TMC/
+cross_species/
+p_sensitivity/
+bootstrap_parametric/summary/
+go_expression_control/out/
+go_expression_control/term_comparison.csv
+go_expression_control/selected_terms_by_mode.csv
+go_expression_control/fig_GO_expression_control.*
+fig1_simulation/figure1.*
+theory/figure2.*
+theory/FigS[12].*
+synthetic_validation/figures/
+alpha_beta_distribution.pdf
+s1_data/S1_Data.csv.gz
+
+# large inputs that are downloaded, and the compiled fitter
+Tabula_Sapiens/Tabula_Sapiens_metadata.csv
+41586_2018_836_MOESM3_ESM.xlsx
+pbfit
+*.bin
+bootstrap_parametric/pboot/tmp_*
+bootstrap_parametric/boot_tasks.txt
+bootstrap_parametric/log/
+
+# made on the cluster by the fitting pipeline
+fitting/*/h5ad/
+fitting/*/prepared_*/
+fitting/*/log/
+
+# made by a new run of the synthetic simulation and fit (count matrices of 126 MB each)
+synthetic_validation/data/
+synthetic_validation/estimate/true_parameters_*
+synthetic_validation/estimate/mle_sizefactor_estimates_*
+synthetic_validation/log/

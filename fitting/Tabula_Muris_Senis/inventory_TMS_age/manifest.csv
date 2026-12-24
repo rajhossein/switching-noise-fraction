@@ -1,0 +1,732 @@
+tissue,cell_type,donor,n_cells,n_donors,max_cells_one_donor,passes_min_cells,written,source,sex,mouse.id
+Lung,classical monocyte,30m,6088,1,6088,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Spleen,B cell,3m,4668,1,4668,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8
+Spleen,B cell,18m,4571,1,4571,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Spleen,B cell,30m,4472,1,4472,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Spleen,B cell,21m,4462,1,4462,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,granulocyte,30m,4043,1,4043,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Tongue,basal cell of epidermis,3m,3964,1,3964,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8;3-M-9
+Tongue,keratinocyte,3m,3536,1,3536,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8;3-M-9
+Limb_Muscle,mesenchymal stem cell,24m,3217,1,3217,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Tongue,keratinocyte,24m,3076,1,3076,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60
+Limb_Muscle,mesenchymal stem cell,18m,2957,1,2957,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Kidney,B cell,24m,2922,1,2922,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Tongue,keratinocyte,1m,2711,1,2711,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Bladder,bladder urothelial cell,24m,2522,1,2522,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60
+Marrow,granulocyte,24m,2511,1,2511,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Limb_Muscle,mesenchymal stem cell,1m,2356,1,2356,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,granulocytopoietic cell,30m,2269,1,2269,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Kidney,epithelial cell of proximal tubule,30m,2211,1,2211,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Thymus,professional antigen presenting cell,24m,2196,1,2196,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-60
+Spleen,B cell,24m,2138,1,2138,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Skin,basal cell of epidermis,21m,2024,1,2024,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Limb_Muscle,mesenchymal stem cell,21m,2007,1,2007,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Heart_and_Aorta,endothelial cell of coronary artery,30m,1966,1,1966,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3
+Pancreas,pancreatic acinar cell,30m,1953,1,1953,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Tongue,basal cell of epidermis,18m,1833,1,1833,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Mammary_Gland,T cell,3m,1829,1,1829,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Tongue,keratinocyte,18m,1819,1,1819,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Tongue,basal cell of epidermis,24m,1788,1,1788,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60
+Tongue,basal cell of epidermis,1m,1778,1,1778,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Spleen,B cell,1m,1755,1,1755,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Skin,epidermal cell,21m,1707,1,1707,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Limb_Muscle,endothelial cell,24m,1683,1,1683,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Marrow,granulocytopoietic cell,24m,1683,1,1683,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Trachea,mesenchymal progenitor cell,3m,1676,1,1676,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Liver,Kupffer cell,30m,1655,1,1655,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Trachea,fibroblast,3m,1652,1,1652,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Trachea,chondrocyte,3m,1630,1,1630,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Mammary_Gland,stromal cell,21m,1597,1,1597,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,granulocyte,18m,1573,1,1573,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Marrow,granulocyte,21m,1520,1,1520,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Fat,myeloid cell,18m,1515,1,1515,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Limb_Muscle,endothelial cell,1m,1504,1,1504,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,intermediate monocyte,30m,1495,1,1495,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Spleen,T cell,3m,1487,1,1487,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8
+Pancreas,pancreatic B cell,18m,1475,1,1475,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Limb_Muscle,mesenchymal stem cell,3m,1468,1,1468,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Bladder,bladder urothelial cell,18m,1385,1,1385,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Marrow,promonocyte,30m,1333,1,1333,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Liver,hepatocyte,1m,1315,1,1315,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,granulocytopoietic cell,18m,1274,1,1274,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Kidney,lymphocyte,24m,1240,1,1240,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Bladder,bladder cell,3m,1235,1,1235,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8;3-M-9
+Marrow,erythroblast,30m,1216,1,1216,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Limb_Muscle,endothelial cell,30m,1184,1,1184,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-4;30-M-5
+Lung,fibroblast of lung,3m,1143,1,1143,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Bladder,bladder urothelial cell,3m,1136,1,1136,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8;3-M-9
+Large_Intestine,enterocyte of epithelium of large intestine,30m,1125,1,1125,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Kidney,kidney proximal convoluted tubule epithelial cell,18m,1117,1,1117,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Lung,lung macrophage,30m,1098,1,1098,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Limb_Muscle,endothelial cell,18m,1081,1,1081,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Limb_Muscle,mesenchymal stem cell,30m,1032,1,1032,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-4;30-M-5
+Heart_and_Aorta,fibroblast of cardiac tissue,30m,1005,1,1005,True,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3
+Liver,hepatocyte,3m,989,1,989,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-8/9
+Marrow,proerythroblast,30m,989,1,989,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Kidney,T cell,24m,987,1,987,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Fat,mesenchymal stem cell of adipose,18m,982,1,982,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Lung,classical monocyte,18m,981,1,981,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Mammary_Gland,luminal epithelial cell of mammary gland,18m,948,1,948,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Kidney,kidney proximal convoluted tubule epithelial cell,1m,938,1,938,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Pancreas,pancreatic B cell,21m,923,1,923,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-55
+Mammary_Gland,T cell,21m,915,1,915,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,proerythroblast,18m,905,1,905,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Marrow,granulocytopoietic cell,21m,897,1,897,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,mature NK T cell,30m,891,1,891,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Trachea,mesenchymal cell,3m,879,1,879,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Kidney,kidney proximal convoluted tubule epithelial cell,30m,864,1,864,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Kidney,kidney proximal convoluted tubule epithelial cell,21m,860,1,860,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Thymus,thymocyte,21m,817,1,817,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Thymus,DN4 thymocyte,24m,784,1,784,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-60
+Spleen,T cell,1m,782,1,782,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Spleen,granulocyte,30m,780,1,780,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Marrow,proerythroblast,21m,762,1,762,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,bronchial smooth muscle cell,18m,756,1,756,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Spleen,T cell,21m,756,1,756,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Limb_Muscle,endothelial cell,21m,755,1,755,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,T cell,30m,750,1,750,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Marrow,granulocytopoietic cell,1m,749,1,749,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Limb_Muscle,macrophage,18m,736,1,736,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Limb_Muscle,macrophage,24m,728,1,728,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Mammary_Gland,B cell,3m,727,1,727,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Marrow,granulocytopoietic cell,3m,727,1,727,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Mammary_Gland,basal cell,21m,716,1,716,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,granulocyte,1m,705,1,705,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,granulocyte,3m,704,1,704,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Marrow,erythroblast,24m,698,1,698,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Thymus,immature T cell,21m,690,1,690,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Limb_Muscle,endothelial cell,3m,687,1,687,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Kidney,kidney proximal convoluted tubule epithelial cell,3m,681,1,681,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Thymus,immature T cell,18m,680,1,680,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Lung,bronchial smooth muscle cell,21m,670,1,670,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Mammary_Gland,B cell,21m,670,1,670,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Fat,mesenchymal stem cell of adipose,30m,659,1,659,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-5
+Fat,endothelial cell,30m,651,1,651,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-5
+Marrow,proerythroblast,24m,644,1,644,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Fat,endothelial cell,18m,636,1,636,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Mammary_Gland,stromal cell,3m,633,1,633,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Bladder,bladder cell,1m,629,1,629,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Marrow,immature B cell,30m,629,1,629,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Thymus,DN4 thymocyte,21m,617,1,617,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,megakaryocyte-erythroid progenitor cell,30m,616,1,616,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Liver,Kupffer cell,1m,614,1,614,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Bladder,bladder cell,24m,600,1,600,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60
+Spleen,T cell,18m,591,1,591,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Lung,alveolar macrophage,1m,577,1,577,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Spleen,megakaryocyte-erythroid progenitor cell,30m,559,1,559,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4
+Kidney,macrophage,30m,553,1,553,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Mammary_Gland,stromal cell,18m,553,1,553,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Bladder,bladder cell,18m,539,1,539,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Marrow,promonocyte,18m,539,1,539,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Thymus,thymocyte,18m,539,1,539,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Lung,NK cell,3m,534,1,534,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Thymus,thymocyte,3m,527,1,527,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Marrow,hematopoietic precursor cell,30m,524,1,524,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Trachea,basal epithelial cell of tracheobronchial tree,3m,521,1,521,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Liver,endothelial cell of hepatic sinusoid,1m,520,1,520,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Limb_Muscle,skeletal muscle satellite cell,1m,509,1,509,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Limb_Muscle,B cell,24m,507,1,507,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Lung,B cell,18m,500,1,500,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Spleen,mature NK T cell,21m,493,1,493,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,monocyte,3m,488,1,488,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Lung,classical monocyte,1m,486,1,486,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,hematopoietic precursor cell,24m,486,1,486,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Heart_and_Aorta,leukocyte,30m,484,1,484,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3
+Mammary_Gland,luminal epithelial cell of mammary gland,21m,480,1,480,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Mammary_Gland,T cell,18m,476,1,476,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Mammary_Gland,luminal epithelial cell of mammary gland,3m,475,1,475,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Mammary_Gland,basal cell,18m,473,1,473,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Kidney,kidney loop of Henle thick ascending limb epithelial cell,1m,460,1,460,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,naive T cell,18m,438,1,438,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Marrow,monocyte,24m,437,1,437,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Lung,bronchial smooth muscle cell,30m,436,1,436,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Thymus,double negative T cell,21m,436,1,436,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,macrophage,30m,428,1,428,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Limb_Muscle,skeletal muscle satellite cell,18m,424,1,424,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Marrow,megakaryocyte-erythroid progenitor cell,18m,424,1,424,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Trachea,endothelial cell,3m,420,1,420,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Heart_and_Aorta,fibroblast of cardiac tissue,18m,417,1,417,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Lung,B cell,21m,414,1,414,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,neutrophil,18m,413,1,413,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Spleen,mature NK T cell,18m,413,1,413,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Marrow,monocyte,18m,412,1,412,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Marrow,erythroid progenitor,24m,402,1,402,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-59;24-M-60
+Kidney,epithelial cell of proximal tubule,18m,400,1,400,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Kidney,kidney collecting duct principal cell,30m,398,1,398,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Mammary_Gland,basal cell,3m,398,1,398,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Skin,keratinocyte stem cell,21m,397,1,397,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Thymus,immature T cell,3m,397,1,397,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Limb_Muscle,T cell,24m,392,1,392,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Marrow,monocyte,21m,392,1,392,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Trachea,granulocyte,3m,385,1,385,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Lung,adventitial cell,3m,375,1,375,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Marrow,monocyte,30m,374,1,374,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Marrow,naive T cell,30m,373,1,373,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Limb_Muscle,smooth muscle cell,1m,370,1,370,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Spleen,plasma cell,30m,369,1,369,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Heart_and_Aorta,endothelial cell of coronary artery,1m,368,1,368,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Trachea,macrophage,3m,357,1,357,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Marrow,hematopoietic precursor cell,21m,348,1,348,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Limb_Muscle,B cell,3m,346,1,346,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Thymus,DN4 thymocyte,18m,345,1,345,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Spleen,T cell,24m,341,1,341,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Thymus,double negative T cell,18m,341,1,341,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Large_Intestine,intestinal crypt stem cell,30m,339,1,339,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Limb_Muscle,skeletal muscle satellite cell,24m,339,1,339,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Fat,T cell,18m,338,1,338,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Spleen,mature NK T cell,3m,338,1,338,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8
+Limb_Muscle,skeletal muscle satellite cell,3m,337,1,337,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Spleen,proerythroblast,30m,337,1,337,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Lung,"CD8-positive, alpha-beta T cell",21m,335,1,335,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Fat,B cell,18m,334,1,334,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Marrow,hematopoietic precursor cell,18m,334,1,334,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,bronchial smooth muscle cell,1m,321,1,321,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Limb_Muscle,T cell,1m,319,1,319,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Kidney,kidney loop of Henle thick ascending limb epithelial cell,3m,310,1,310,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Marrow,macrophage,30m,310,1,310,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Kidney,kidney loop of Henle thick ascending limb epithelial cell,30m,309,1,309,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Limb_Muscle,macrophage,1m,306,1,306,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,megakaryocyte-erythroid progenitor cell,24m,304,1,304,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Fat,B cell,30m,301,1,301,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-5
+Limb_Muscle,T cell,3m,298,1,298,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Heart_and_Aorta,endothelial cell of coronary artery,18m,295,1,295,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Lung,B cell,30m,295,1,295,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Heart_and_Aorta,fibroblast of cardiac tissue,21m,294,1,294,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,alveolar macrophage,30m,290,1,290,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Marrow,monocyte,1m,290,1,290,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,promonocyte,24m,290,1,290,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Limb_Muscle,B cell,1m,287,1,287,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,non-classical monocyte,30m,287,1,287,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Marrow,hematopoietic precursor cell,3m,285,1,285,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Kidney,macrophage,24m,284,1,284,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Kidney,fenestrated cell,30m,281,1,281,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Heart_and_Aorta,endothelial cell of coronary artery,24m,279,1,279,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Heart_and_Aorta,erythrocyte,30m,279,1,279,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3
+Spleen,macrophage,24m,277,1,277,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Limb_Muscle,macrophage,3m,276,1,276,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Pancreas,pancreatic B cell,30m,276,1,276,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Spleen,mature NK T cell,24m,275,1,275,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Limb_Muscle,B cell,30m,274,1,274,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-4;30-M-5
+Spleen,granulocyte,24m,274,1,274,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Limb_Muscle,macrophage,21m,273,1,273,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Liver,hepatocyte,18m,267,1,267,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-51
+Heart_and_Aorta,fibroblast of cardiac tissue,1m,266,1,266,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Kidney,macrophage,18m,264,1,264,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Marrow,precursor B cell,3m,259,1,259,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Heart_and_Aorta,endothelial cell of coronary artery,21m,258,1,258,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Mammary_Gland,endothelial cell,3m,254,1,254,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Thymus,DN4 thymocyte,3m,254,1,254,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Fat,mesenchymal stem cell of adipose,21m,252,1,252,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,macrophage,3m,252,1,252,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8
+Marrow,promonocyte,21m,251,1,251,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Liver,hepatocyte,21m,250,1,250,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54
+Pancreas,pancreatic ductal cel,30m,248,1,248,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Kidney,kidney loop of Henle thick ascending limb epithelial cell,18m,247,1,247,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Liver,NK cell,1m,247,1,247,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Limb_Muscle,smooth muscle cell,18m,243,1,243,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,classical monocyte,21m,242,1,242,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,megakaryocyte-erythroid progenitor cell,21m,242,1,242,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,plasma cell,24m,241,1,241,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Mammary_Gland,B cell,18m,235,1,235,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Limb_Muscle,skeletal muscle satellite cell,21m,234,1,234,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,"CD8-positive, alpha-beta T cell",18m,234,1,234,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Marrow,naive T cell,24m,233,1,233,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Marrow,promonocyte,3m,231,1,231,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Spleen,erythroblast,24m,230,1,230,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Large_Intestine,epithelial cell of large intestine,30m,229,1,229,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Kidney,kidney loop of Henle thick ascending limb epithelial cell,21m,228,1,228,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,T cell,30m,227,1,227,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Lung,NK cell,21m,227,1,227,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,naive T cell,21m,226,1,226,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Liver,myeloid leukocyte,30m,223,1,223,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Mammary_Gland,endothelial cell,21m,223,1,223,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,macrophage,18m,223,1,223,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Liver,Kupffer cell,18m,221,1,221,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-51
+Mammary_Gland,macrophage,21m,220,1,220,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Limb_Muscle,smooth muscle cell,24m,218,1,218,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Heart_and_Aorta,fibroblast of cardiac tissue,24m,217,1,217,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Heart_and_Aorta,smooth muscle cell,30m,216,1,216,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3
+Limb_Muscle,skeletal muscle satellite cell,30m,212,1,212,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-4;30-M-5
+Marrow,plasma cell,30m,212,1,212,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Heart_and_Aorta,fibroblast of cardiac tissue,3m,210,1,210,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Marrow,late pro-B cell,30m,210,1,210,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Spleen,erythroblast,30m,209,1,209,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Spleen,proerythroblast,24m,209,1,209,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Lung,alveolar macrophage,3m,208,1,208,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Kidney,fenestrated cell,1m,206,1,206,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Fat,myeloid cell,30m,201,1,201,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-5
+Lung,alveolar macrophage,18m,200,1,200,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Heart_and_Aorta,endocardial cell,30m,198,1,198,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3
+Kidney,kidney distal convoluted tubule epithelial cell,18m,198,1,198,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Spleen,megakaryocyte-erythroid progenitor cell,24m,196,1,196,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-59
+Kidney,epithelial cell of proximal tubule,3m,195,1,195,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Lung,non-classical monocyte,21m,194,1,194,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,"CD8-positive, alpha-beta T cell",30m,193,1,193,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Trachea,epithelial cell,3m,193,1,193,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6
+Lung,mature NK T cell,30m,191,1,191,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Spleen,macrophage,21m,191,1,191,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,brush cell,21m,190,1,190,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,fenestrated cell,18m,190,1,190,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Thymus,double negative T cell,3m,189,1,189,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Bladder,bladder urothelial cell,1m,188,1,188,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Fat,endothelial cell,21m,188,1,188,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,non-classical monocyte,18m,187,1,187,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,non-classical monocyte,3m,185,1,185,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Marrow,promonocyte,1m,183,1,183,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Kidney,fenestrated cell,3m,181,1,181,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Lung,pulmonary interstitial fibroblast,3m,181,1,181,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Thymus,professional antigen presenting cell,21m,181,1,181,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,erythroblast,1m,178,1,178,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,precursor B cell,18m,178,1,178,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Bladder,leukocyte,24m,177,1,177,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60
+Marrow,proerythroblast,3m,177,1,177,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Kidney,kidney distal convoluted tubule epithelial cell,21m,174,1,174,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Mammary_Gland,endothelial cell,18m,174,1,174,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Spleen,plasma cell,21m,171,1,171,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,podocyte,30m,170,1,170,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Kidney,epithelial cell of proximal tubule,1m,169,1,169,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Kidney,fenestrated cell,21m,169,1,169,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Limb_Muscle,T cell,30m,169,1,169,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-4;30-M-5
+Lung,B cell,3m,168,1,168,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Marrow,hematopoietic precursor cell,1m,167,1,167,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Skin,stem cell of epidermis,21m,167,1,167,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Limb_Muscle,macrophage,30m,166,1,166,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-4;30-M-5
+Lung,fibroblast of lung,18m,166,1,166,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Mammary_Gland,macrophage,3m,165,1,165,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Marrow,naive T cell,1m,164,1,164,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Spleen,macrophage,18m,164,1,164,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Marrow,precursor B cell,30m,163,1,163,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Large_Intestine,large intestine goblet cell,30m,158,1,158,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Lung,NK cell,18m,158,1,158,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,non-classical monocyte,1m,157,1,157,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,bronchial smooth muscle cell,3m,156,1,156,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Fat,myeloid cell,21m,155,1,155,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Liver,NK cell,30m,155,1,155,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Marrow,megakaryocyte-erythroid progenitor cell,1m,155,1,155,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Pancreas,pancreatic A cell,18m,155,1,155,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Lung,mature NK T cell,18m,152,1,152,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Pancreas,pancreatic acinar cell,21m,151,1,151,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,NK cell,3m,151,1,151,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8
+Marrow,erythroblast,18m,148,1,148,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Kidney,kidney distal convoluted tubule epithelial cell,30m,147,1,147,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Lung,NK cell,1m,145,1,145,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Limb_Muscle,smooth muscle cell,30m,144,1,144,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-4;30-M-5
+Marrow,macrophage,21m,144,1,144,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,"CD4-positive, alpha-beta T cell",1m,143,1,143,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Pancreas,pancreatic D cell,18m,143,1,143,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Heart_and_Aorta,leukocyte,18m,140,1,140,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Kidney,macrophage,3m,139,1,139,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Fat,T cell,30m,137,1,137,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-5
+Marrow,proerythroblast,1m,136,1,136,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Heart_and_Aorta,endocardial cell,21m,135,1,135,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Mammary_Gland,macrophage,18m,134,1,134,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Marrow,naive T cell,3m,134,1,134,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Marrow,megakaryocyte-erythroid progenitor cell,3m,133,1,133,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Spleen,mature NK T cell,1m,132,1,132,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Bladder,endothelial cell,24m,131,1,131,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60
+Heart_and_Aorta,endocardial cell,18m,131,1,131,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Marrow,macrophage,24m,131,1,131,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Kidney,kidney collecting duct principal cell,18m,130,1,130,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Marrow,plasma cell,24m,130,1,130,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Lung,NK cell,30m,129,1,129,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Heart_and_Aorta,endothelial cell of coronary artery,3m,127,1,127,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Pancreas,pancreatic PP cell,18m,127,1,127,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Trachea,smooth muscle cell of trachea,3m,127,1,127,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Spleen,proerythroblast,3m,126,1,126,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8
+Kidney,kidney distal convoluted tubule epithelial cell,3m,125,1,125,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Lung,classical monocyte,3m,125,1,125,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Lung,B cell,1m,124,1,124,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,"CD4-positive, alpha-beta T cell",3m,123,1,123,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-7/8
+Liver,B cell,30m,120,1,120,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Spleen,plasma cell,18m,120,1,120,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Bladder,endothelial cell,1m,118,1,118,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Marrow,precursor B cell,1m,118,1,118,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,late pro-B cell,18m,116,1,116,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Spleen,macrophage,1m,116,1,116,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Kidney,kidney collecting duct principal cell,3m,113,1,113,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Kidney,lymphocyte,30m,111,1,111,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Lung,intermediate monocyte,1m,111,1,111,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Liver,NK cell,18m,109,1,109,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-51
+Spleen,plasma cell,24m,109,1,109,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Spleen,proerythroblast,18m,109,1,109,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Kidney,kidney mesangial cell,1m,108,1,108,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,"CD4-positive, alpha-beta T cell",21m,107,1,107,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,vein endothelial cell,21m,107,1,107,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,naive B cell,30m,107,1,107,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Heart_and_Aorta,endocardial cell,24m,106,1,106,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Lung,"CD4-positive, alpha-beta T cell",30m,106,1,106,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Kidney,kidney cortex artery cell,30m,105,1,105,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Kidney,macrophage,21m,105,1,105,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,precursor B cell,21m,105,1,105,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Pancreas,pancreatic A cell,21m,105,1,105,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-55
+Heart_and_Aorta,smooth muscle cell,1m,104,1,104,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Limb_Muscle,smooth muscle cell,3m,102,1,102,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Marrow,late pro-B cell,21m,102,1,102,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,proerythroblast,21m,102,1,102,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Tongue,Langerhans cell,24m,102,1,102,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60
+Lung,fibroblast of lung,21m,101,1,101,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,macrophage,3m,101,1,101,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Kidney,kidney distal convoluted tubule epithelial cell,1m,100,1,100,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Kidney,podocyte,3m,98,1,98,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Marrow,naive B cell,21m,97,1,97,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,NK cell,30m,97,1,97,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Pancreas,pancreatic D cell,21m,96,1,96,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-55
+Kidney,kidney proximal straight tubule epithelial cell,3m,95,1,95,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Lung,intermediate monocyte,18m,95,1,95,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Marrow,basophil,30m,95,1,95,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Heart_and_Aorta,leukocyte,21m,94,1,94,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Heart_and_Aorta,leukocyte,24m,93,1,93,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Lung,vein endothelial cell,18m,93,1,93,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Pancreas,leukocyte,21m,93,1,93,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,precursor B cell,24m,92,1,92,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Kidney,podocyte,1m,91,1,91,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,alveolar macrophage,21m,91,1,91,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,immature B cell,24m,91,1,91,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Fat,epithelial cell,18m,90,1,90,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Kidney,brush cell,18m,89,1,89,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Spleen,NK cell,21m,89,1,89,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Fat,T cell,21m,88,1,88,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Limb_Muscle,Schwann cell,1m,88,1,88,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Limb_Muscle,smooth muscle cell,21m,88,1,88,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Liver,endothelial cell of hepatic sinusoid,30m,88,1,88,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Trachea,blood cell,3m,88,1,88,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Lung,fibroblast of lung,1m,87,1,87,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Heart_and_Aorta,leukocyte,1m,85,1,85,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Kidney,lymphocyte,18m,85,1,85,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Kidney,fibroblast,30m,84,1,84,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Bladder,leukocyte,18m,83,1,83,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Heart_and_Aorta,cardiomyocyte,30m,83,1,83,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3
+Kidney,kidney collecting duct principal cell,1m,83,1,83,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Limb_Muscle,B cell,21m,83,1,83,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,T cell,21m,83,1,83,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,B cell,30m,81,1,81,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Kidney,kidney capillary endothelial cell,3m,80,1,80,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Kidney,kidney cortex artery cell,18m,79,1,79,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Marrow,macrophage,1m,79,1,79,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Kidney,epithelial cell of proximal tubule,21m,78,1,78,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Liver,hepatocyte,24m,78,1,78,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Lung,T cell,30m,78,1,78,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Spleen,NK cell,18m,77,1,77,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Thymus,professional antigen presenting cell,18m,75,1,75,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Spleen,proerythroblast,1m,74,1,74,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Lung,vein endothelial cell,30m,73,1,73,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Heart_and_Aorta,cardiomyocyte,21m,72,1,72,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,podocyte,18m,72,1,72,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Lung,"CD4-positive, alpha-beta T cell",18m,72,1,72,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Bladder,leukocyte,3m,70,1,70,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8;3-M-9
+Lung,"CD8-positive, alpha-beta T cell",3m,70,1,70,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Lung,myeloid dendritic cell,30m,70,1,70,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Kidney,kidney cortex artery cell,3m,68,1,68,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Spleen,granulocyte,21m,68,1,68,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,kidney cortex artery cell,21m,67,1,67,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,kidney mesangial cell,3m,67,1,67,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Marrow,erythroblast,3m,66,1,66,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Marrow,late pro-B cell,24m,66,1,66,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Kidney,T cell,18m,65,1,65,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Kidney,brush cell,1m,65,1,65,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Kidney,kidney collecting duct principal cell,21m,65,1,65,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,podocyte,21m,65,1,65,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,T cell,18m,64,1,64,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,neutrophil,1m,64,1,64,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Kidney,kidney cortex artery cell,1m,62,1,62,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Kidney,macrophage,1m,62,1,62,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,naive B cell,3m,62,1,62,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Heart_and_Aorta,endocardial cell,3m,61,1,61,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Spleen,NK cell,1m,60,1,60,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Thymus,DN3 thymocyte,18m,60,1,60,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Limb_Muscle,skeletal muscle cell,30m,58,1,58,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-4;30-M-5
+Bladder,endothelial cell,3m,57,1,57,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8;3-M-9
+Skin,T cell,21m,57,1,57,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Fat,erythroblast,18m,56,1,56,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Kidney,lymphocyte,21m,56,1,56,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,plasma cell,30m,56,1,56,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Lung,adventitial cell,18m,56,1,56,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,regulatory T cell,30m,55,1,55,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Heart_and_Aorta,leukocyte,3m,54,1,54,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Lung,type II pneumocyte,3m,54,1,54,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Marrow,erythroblast,21m,54,1,54,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Heart_and_Aorta,cardiomyocyte,1m,53,1,53,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Heart_and_Aorta,cardiomyocyte,18m,52,1,52,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-53
+Kidney,kidney loop of Henle ascending limb epithelial cell,1m,52,1,52,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,naive B cell,18m,52,1,52,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Kidney,B cell,18m,51,1,51,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Kidney,B cell,21m,51,1,51,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Pancreas,pancreatic ductal cel,18m,51,1,51,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Spleen,NK cell,24m,51,1,51,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Thymus,DN3 thymocyte,21m,51,1,51,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Fat,epithelial cell,21m,50,1,50,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Heart_and_Aorta,mast cell,30m,50,1,50,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2
+Kidney,brush cell,30m,50,1,50,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Lung,mature NK T cell,21m,50,1,50,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Pancreas,endothelial cell,18m,50,1,50,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Pancreas,pancreatic A cell,30m,50,1,50,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Kidney,T cell,21m,49,1,49,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,naive B cell,24m,49,1,49,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Fat,B cell,21m,48,1,48,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,kidney loop of Henle ascending limb epithelial cell,3m,48,1,48,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Lung,myeloid dendritic cell,18m,48,1,48,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Trachea,neuroendocrine cell,3m,48,1,48,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Heart_and_Aorta,cardiomyocyte,3m,47,1,47,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Heart_and_Aorta,endocardial cell,1m,47,1,47,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Kidney,NK cell,24m,47,1,47,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Limb_Muscle,Schwann cell,24m,47,1,47,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Limb_Muscle,skeletal muscle cell,24m,47,1,47,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Limb_Muscle,Schwann cell,18m,46,1,46,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Limb_Muscle,Schwann cell,30m,46,1,46,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-4;30-M-5
+Lung,basophil,21m,46,1,46,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,myeloid dendritic cell,1m,46,1,46,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Pancreas,leukocyte,18m,45,1,45,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Skin,basal cell of epidermis,18m,44,1,44,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Lung,adventitial cell,21m,43,1,43,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,kidney capillary endothelial cell,1m,42,1,42,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,myeloid dendritic cell,21m,42,1,42,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,macrophage dendritic cell progenitor,3m,42,1,42,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8
+Marrow,NK cell,21m,41,1,41,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Pancreas,leukocyte,30m,41,1,41,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-5
+Bladder,endothelial cell,18m,40,1,40,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Liver,myeloid leukocyte,18m,40,1,40,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-51
+Lung,basophil,30m,40,1,40,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Marrow,immature B cell,18m,40,1,40,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Limb_Muscle,T cell,18m,39,1,39,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-51;18-M-52;18-M-53
+Liver,B cell,21m,39,1,39,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54
+Lung,myeloid dendritic cell,3m,39,1,39,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Marrow,plasma cell,3m,39,1,39,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Fat,lymphocyte,30m,38,1,38,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-5
+Kidney,kidney loop of Henle ascending limb epithelial cell,18m,38,1,38,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Lung,"CD8-positive, alpha-beta T cell",1m,38,1,38,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Tongue,Langerhans cell,3m,38,1,38,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8;3-M-9
+Kidney,kidney loop of Henle ascending limb epithelial cell,30m,37,1,37,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Kidney,kidney mesangial cell,18m,37,1,37,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Limb_Muscle,T cell,21m,37,1,37,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,fibroblast,18m,36,1,36,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Large_Intestine,hematopoietic stem cell,30m,36,1,36,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Bladder,leukocyte,1m,35,1,35,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Liver,myeloid leukocyte,1m,35,1,35,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,type II pneumocyte,18m,35,1,35,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-51;18-M-52;18-M-53
+Heart_and_Aorta,smooth muscle cell,18m,34,1,34,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Marrow,late pro-B cell,3m,34,1,34,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Heart_and_Aorta,smooth muscle cell,24m,33,1,33,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Lung,pericyte cell,3m,33,1,33,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Marrow,immature B cell,1m,33,1,33,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Pancreas,pancreatic D cell,30m,33,1,33,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Thymus,DN3 thymocyte,3m,33,1,33,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Kidney,lymphocyte,3m,32,1,32,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Liver,NK cell,21m,32,1,32,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54
+Lung,smooth muscle cell of the pulmonary artery,18m,32,1,32,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Spleen,macrophage dendritic cell progenitor,30m,32,1,32,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Kidney,kidney mesangial cell,21m,31,1,31,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,ciliated columnar cell of tracheobronchial tree,3m,31,1,31,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Marrow,NK cell,30m,31,1,31,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-5
+Marrow,naive B cell,1m,31,1,31,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Heart_and_Aorta,erythrocyte,18m,30,1,30,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Liver,hepatocyte,30m,30,1,30,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-5
+Thymus,professional antigen presenting cell,3m,30,1,30,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Limb_Muscle,skeletal muscle cell,18m,29,1,29,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,adventitial cell,1m,29,1,29,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,intermediate monocyte,3m,29,1,29,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Lung,neutrophil,21m,29,1,29,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Pancreas,endothelial cell,30m,29,1,29,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Liver,hepatic stellate cell,1m,28,1,28,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,regulatory T cell,18m,28,1,28,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,vein endothelial cell,3m,28,1,28,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Skin,epidermal cell,18m,28,1,28,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Heart_and_Aorta,cardiomyocyte,24m,27,1,27,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Liver,endothelial cell of hepatic sinusoid,18m,27,1,27,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-51
+Marrow,plasma cell,18m,27,1,27,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-53
+Pancreas,pancreatic PP cell,21m,27,1,27,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-55
+Spleen,macrophage dendritic cell progenitor,24m,27,1,27,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Heart_and_Aorta,smooth muscle cell,21m,26,1,26,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,kidney loop of Henle ascending limb epithelial cell,21m,26,1,26,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Limb_Muscle,Schwann cell,21m,26,1,26,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,fibroblast of lung,30m,26,1,26,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Lung,smooth muscle cell of the pulmonary artery,21m,26,1,26,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,NK cell,3m,26,1,26,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Spleen,plasma cell,3m,26,1,26,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8
+Heart_and_Aorta,mast cell,18m,25,1,25,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52;18-M-53
+Kidney,kidney collecting duct epithelial cell,3m,25,1,25,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Limb_Muscle,skeletal muscle cell,21m,25,1,25,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Liver,Kupffer cell,21m,25,1,25,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54
+Marrow,NK cell,18m,25,1,25,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Liver,B cell,18m,24,1,24,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-51
+Lung,neutrophil,3m,24,1,24,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6
+Spleen,macrophage dendritic cell progenitor,21m,24,1,24,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,megakaryocyte-erythroid progenitor cell,21m,24,1,24,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Fat,erythroblast,30m,23,1,23,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-5
+Heart_and_Aorta,cardiac neuron,30m,23,1,23,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3
+Heart_and_Aorta,smooth muscle cell,3m,23,1,23,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Lung,adventitial cell,30m,23,1,23,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Lung,plasma cell,30m,23,1,23,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4
+Lung,pulmonary interstitial fibroblast,1m,23,1,23,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Pancreas,pancreatic ductal cel,24m,23,1,23,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-60
+Heart_and_Aorta,erythrocyte,21m,22,1,22,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,neutrophil,30m,22,1,22,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Pancreas,endothelial cell,21m,22,1,22,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,immature NKT cell,30m,22,1,22,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Limb_Muscle,Schwann cell,3m,21,1,21,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Lung,lung macrophage,21m,21,1,21,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,plasmacytoid dendritic cell,1m,21,1,21,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,immature B cell,3m,21,1,21,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Skin,keratinocyte stem cell,18m,21,1,21,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Spleen,megakaryocyte-erythroid progenitor cell,1m,21,1,21,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Spleen,megakaryocyte-erythroid progenitor cell,18m,21,1,21,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Heart_and_Aorta,cardiac neuron,1m,20,1,20,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Kidney,brush cell,3m,20,1,20,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Kidney,kidney capillary endothelial cell,18m,20,1,20,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Lung,mature NK T cell,1m,20,1,20,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,regulatory T cell,21m,20,1,20,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Heart_and_Aorta,cardiac neuron,18m,19,1,19,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Liver,endothelial cell of hepatic sinusoid,3m,19,1,19,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-8/9
+Lung,basophil,18m,19,1,19,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,intermediate monocyte,21m,19,1,19,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,vein endothelial cell,1m,19,1,19,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,plasma cell,21m,19,1,19,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Pancreas,pancreatic acinar cell,18m,19,1,19,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Kidney,T cell,3m,18,1,18,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Kidney,kidney mesangial cell,30m,18,1,18,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Limb_Muscle,skeletal muscle cell,1m,18,1,18,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Liver,Kupffer cell,24m,18,1,18,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-59
+Lung,type II pneumocyte,21m,18,1,18,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Marrow,NK cell,24m,18,1,18,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59;24-M-60;24-M-61
+Marrow,plasma cell,1m,18,1,18,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Pancreas,pancreatic acinar cell,24m,18,1,18,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-60
+Tongue,Langerhans cell,1m,18,1,18,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Fat,lymphocyte,18m,17,1,17,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Heart_and_Aorta,cardiac neuron,21m,17,1,17,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Liver,B cell,1m,17,1,17,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Liver,plasmacytoid dendritic cell,30m,17,1,17,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Spleen,immature NKT cell,18m,17,1,17,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Spleen,megakaryocyte-erythroid progenitor cell,3m,17,1,17,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8
+Thymus,immature T cell,24m,17,1,17,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-60
+Tongue,Langerhans cell,18m,17,1,17,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Kidney,plasma cell,21m,16,1,16,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,basophil,3m,16,1,16,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-5/6;3-M-7/8
+Lung,lung macrophage,18m,16,1,16,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52;18-M-53
+Lung,plasma cell,21m,16,1,16,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,smooth muscle cell of the pulmonary artery,3m,16,1,16,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Pancreas,pancreatic ductal cel,21m,16,1,16,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,granulocyte,18m,16,1,16,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Spleen,immature NKT cell,1m,16,1,16,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Spleen,macrophage dendritic cell progenitor,18m,16,1,16,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Limb_Muscle,skeletal muscle cell,3m,15,1,15,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Liver,plasmacytoid dendritic cell,1m,15,1,15,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,T cell,1m,15,1,15,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,dendritic cell,30m,15,1,15,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Lung,lung macrophage,3m,15,1,15,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-7/8
+Lung,plasmacytoid dendritic cell,3m,15,1,15,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-7/8
+Lung,plasmacytoid dendritic cell,18m,15,1,15,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-51;18-M-52;18-M-53
+Kidney,fibroblast,1m,14,1,14,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Kidney,fibroblast,3m,14,1,14,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Limb_Muscle,B cell,18m,14,1,14,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Liver,endothelial cell of hepatic sinusoid,21m,14,1,14,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54
+Lung,plasmacytoid dendritic cell,30m,14,1,14,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Marrow,basophil,24m,14,1,14,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-60;24-M-61
+Fat,erythroblast,21m,13,1,13,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,T cell,1m,13,1,13,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Kidney,fibroblast,21m,13,1,13,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Liver,Kupffer cell,3m,13,1,13,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Lung,smooth muscle cell of the pulmonary artery,1m,13,1,13,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Spleen,erythroblast,3m,13,1,13,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-8
+Heart_and_Aorta,erythrocyte,24m,12,1,12,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Kidney,kidney capillary endothelial cell,21m,12,1,12,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,lymphocyte,1m,12,1,12,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Kidney,plasma cell,18m,12,1,12,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52
+Lung,endothelial cell of lymphatic vessel,21m,12,1,12,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,regulatory T cell,3m,12,1,12,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-7/8
+Marrow,immature B cell,21m,12,1,12,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Spleen,granulocyte,1m,12,1,12,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Spleen,immature NKT cell,3m,12,1,12,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-M-8
+Lung,T cell,3m,11,1,11,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-56;3-F-57;3-M-7/8
+Lung,endothelial cell of lymphatic vessel,18m,11,1,11,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-51;18-M-52;18-M-53
+Lung,pericyte cell,1m,11,1,11,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,smooth muscle cell of the pulmonary artery,30m,11,1,11,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Lung,type II pneumocyte,30m,11,1,11,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Heart_and_Aorta,erythrocyte,3m,10,1,10,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Kidney,B cell,1m,10,1,10,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,ciliated columnar cell of tracheobronchial tree,1m,10,1,10,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,dendritic cell,18m,10,1,10,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,endothelial cell of lymphatic vessel,30m,10,1,10,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Lung,plasmacytoid dendritic cell,21m,10,1,10,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Kidney,B cell,3m,9,1,9,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Lung,basophil,1m,9,1,9,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,ciliated columnar cell of tracheobronchial tree,18m,9,1,9,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-51;18-M-52;18-M-53
+Lung,dendritic cell,21m,9,1,9,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,pulmonary interstitial fibroblast,18m,9,1,9,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,pulmonary interstitial fibroblast,21m,9,1,9,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Pancreas,pancreatic stellate cell,30m,9,1,9,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-5
+Spleen,immature NKT cell,21m,9,1,9,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Thymus,thymocyte,24m,9,1,9,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-60
+Kidney,NK cell,18m,8,1,8,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Liver,plasmacytoid dendritic cell,18m,8,1,8,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-51
+Lung,pericyte cell,18m,8,1,8,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-F-51;18-M-52;18-M-53
+Lung,pericyte cell,30m,8,1,8,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-4;30-M-5
+Lung,regulatory T cell,1m,8,1,8,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,NK cell,1m,8,1,8,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,basophil,1m,8,1,8,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Spleen,immature NKT cell,24m,8,1,8,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Kidney,kidney capillary endothelial cell,30m,7,1,7,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4
+Liver,NK cell,24m,7,1,7,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-59
+Liver,endothelial cell of hepatic sinusoid,24m,7,1,7,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-58;24-M-59
+Lung,lung macrophage,1m,7,1,7,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,mature NK T cell,3m,7,1,7,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Lung,type II pneumocyte,1m,7,1,7,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62
+Pancreas,endothelial cell,24m,7,1,7,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-60
+Spleen,macrophage dendritic cell progenitor,1m,7,1,7,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Spleen,plasma cell,1m,7,1,7,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Lung,dendritic cell,1m,6,1,6,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,endothelial cell of lymphatic vessel,1m,6,1,6,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Pancreas,pancreatic stellate cell,18m,6,1,6,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Spleen,erythroblast,21m,6,1,6,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54
+Fat,epithelial cell,30m,5,1,5,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-5
+Kidney,leukocyte,3m,5,1,5,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-8;3-M-9
+Liver,hepatic stellate cell,30m,5,1,5,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-5
+Liver,myeloid leukocyte,24m,5,1,5,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-59
+Lung,club cell of bronchiole,21m,5,1,5,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,dendritic cell,3m,5,1,5,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56;3-F-57
+Lung,plasma cell,18m,5,1,5,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-51;18-M-53
+Skin,T cell,18m,5,1,5,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Spleen,granulocyte,3m,5,1,5,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Thymus,double negative T cell,24m,5,1,5,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-60
+Kidney,NK cell,3m,4,1,4,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-9
+Kidney,NK cell,30m,4,1,4,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-3;30-M-4;30-M-5
+Liver,myeloid leukocyte,21m,4,1,4,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54
+Lung,ciliated columnar cell of tracheobronchial tree,21m,4,1,4,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Lung,club cell of bronchiole,18m,4,1,4,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52;18-M-53
+Lung,lung neuroendocrine cell,3m,4,1,4,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6;3-M-7/8
+Marrow,late pro-B cell,1m,4,1,4,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Pancreas,pancreatic stellate cell,21m,4,1,4,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Skin,stem cell of epidermis,18m,4,1,4,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,18-M-52
+Spleen,erythroblast,1m,4,1,4,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Spleen,erythroblast,18m,4,1,4,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-50;18-F-51
+Heart_and_Aorta,erythrocyte,1m,3,1,3,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Kidney,kidney cell,3m,3,1,3,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-9
+Liver,B cell,24m,3,1,3,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-59
+Lung,ciliated columnar cell of tracheobronchial tree,30m,3,1,3,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4;30-M-5
+Lung,club cell of bronchiole,30m,3,1,3,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-2;30-M-4
+Lung,plasma cell,1m,3,1,3,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Marrow,basophil,3m,3,1,3,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-57
+Marrow,basophil,18m,3,1,3,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,18-F-50;18-M-52
+Marrow,erythroid progenitor,21m,3,1,3,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-55
+Pancreas,pancreatic PP cell,30m,3,1,3,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-4;30-M-5
+Heart_and_Aorta,cardiac neuron,3m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Kidney,NK cell,21m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54;21-F-55
+Liver,NK cell,3m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Liver,duct epithelial cell,3m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-8/9
+Liver,hepatic stellate cell,18m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-51
+Liver,hepatic stellate cell,21m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54
+Lung,club cell of bronchiole,1m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62;1-M-63
+Lung,endothelial cell of lymphatic vessel,3m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-57
+Lung,plasma cell,3m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female;male,3-F-57;3-M-7/8
+Marrow,erythroid progenitor,30m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,30-M-3;30-M-5
+Pancreas,pancreatic stellate cell,24m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-60
+Thymus,DN3 thymocyte,24m,2,1,2,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-60
+Heart_and_Aorta,mast cell,24m,1,1,1,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-59
+Kidney,NK cell,1m,1,1,1,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-63
+Liver,hepatic stellate cell,3m,1,1,1,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,3-F-56
+Liver,hepatic stellate cell,24m,1,1,1,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-59
+Liver,plasmacytoid dendritic cell,21m,1,1,1,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54
+Lung,club cell of bronchiole,3m,1,1,1,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,3-M-5/6
+Lung,pericyte cell,21m,1,1,1,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-55
+Marrow,basophil,21m,1,1,1,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,21-F-54
+Marrow,erythroid progenitor,1m,1,1,1,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,1-M-62
+Marrow,erythroid progenitor,18m,1,1,1,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,female,18-F-51
+Pancreas,leukocyte,24m,1,1,1,False,False,tabula-muris-senis-droplet-official-raw-obj.h5ad,male,24-M-60

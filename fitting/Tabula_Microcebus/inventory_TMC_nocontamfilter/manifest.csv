@@ -1,0 +1,990 @@
+tissue,cell_type,donor,n_cells,n_donors,max_cells_one_donor,passes_min_cells,written,source,age,sex
+Bone_marrow,neutrophil,L2,14364,1,14364,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Skin,epidermal cell,L4,9092,1,9092,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,neutrophil,L2,8565,1,8565,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Skin,basal cell of epidermis,L4,7808,1,7808,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,neutrophil,L1,6264,1,6264,True,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Blood,neutrophil,L2,4235,1,4235,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,erythroid lineage cell,L4,3972,1,3972,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Mammary_gland,"CD4-positive, alpha-beta T cell",L3,3766,1,3766,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Tongue,oral mucosa squamous cell,L4,3749,1,3749,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,neutrophil,L4,3712,1,3712,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,natural killer cell,L4,3151,1,3151,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,"CD4-positive, alpha-beta T cell",L2,3050,1,3050,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,alveolar macrophage,L4,2973,1,2973,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,neutrophil,L3,2939,1,2939,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,neutrophil,L1,2829,1,2829,True,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Testes,spermatocyte,L4,2818,1,2818,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Testes,spermatid,L4,2723,1,2723,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,neutrophil,L4,2525,1,2525,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,capillary endothelial cell,L4,2244,1,2244,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Skin,basal cell of epidermis,L2,2200,1,2200,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,neutrophil,L3,2071,1,2071,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Skin,hair follicle cell,L4,1995,1,1995,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,fibroblast,L4,1924,1,1924,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,T cell,L4,1911,1,1911,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,B cell,L4,1898,1,1898,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,capillary endothelial cell,L2,1626,1,1626,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,fibroblast,L2,1550,1,1550,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,monocyte,L2,1484,1,1484,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,"CD4-positive, alpha-beta T cell",L1,1453,1,1453,True,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,monocyte,L4,1411,1,1411,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,"CD8-positive, alpha-beta T cell",L3,1339,1,1339,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bladder,neutrophil,L2,1191,1,1191,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,neutrophil,L2,1165,1,1165,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,alveolar macrophage,L2,1163,1,1163,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Skin,hair follicle cell,L2,1162,1,1162,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,"CD4-positive, alpha-beta T cell",L4,1143,1,1143,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Tongue,oral mucosa squamous cell,L2,1099,1,1099,True,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,monocyte,L1,1023,1,1023,True,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,macrophage,L4,1017,1,1017,True,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,pancreatic acinar cell,L2,956,1,956,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,fat cell,L2,897,1,897,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Hypothalamus_Pituitary,neutrophil,L4,897,1,897,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Eye_retina,retinal rod cell,L4,863,1,863,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,vasa recta ascending limb cell,L3,836,1,836,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,"CD4-positive, alpha-beta T cell",L4,812,1,812,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,neutrophil,L2,792,1,792,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,plasma cell,L2,788,1,788,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Skin,epidermal cell,L2,785,1,785,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Limb_muscle,"CD4-positive, alpha-beta T cell",L2,781,1,781,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Heart,fibroblast,L3,778,1,778,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,neutrophil,L2,757,1,757,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,fibroblast of lung,L4,752,1,752,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,erythroid lineage cell,L4,738,1,738,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,"CD8-positive, alpha-beta T cell",L2,737,1,737,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,capillary endothelial cell,L4,736,1,736,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,erythroid lineage cell,L2,729,1,729,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,B cell,L4,726,1,726,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,erythroid lineage cell,L2,718,1,718,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,neutrophil,L3,710,1,710,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,kidney proximal convoluted tubule epithelial cell,L4,687,1,687,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,B cell,L1,676,1,676,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Spleen,plasma cell,L3,664,1,664,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,monocyte,L2,659,1,659,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,macrophage,L3,658,1,658,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,macrophage,L2,654,1,654,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,macrophage,L2,646,1,646,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,"CD4-positive, alpha-beta T cell",L3,601,1,601,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,type II pneumocyte,L4,601,1,601,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,fibroblast,L2,600,1,600,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,B cell,L3,596,1,596,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,kidney proximal convoluted tubule epithelial cell,L3,588,1,588,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Fat,neutrophil,L2,587,1,587,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,enterocyte of epithelium of small intestine,L4,571,1,571,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,monocyte,L3,569,1,569,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,macrophage,L1,565,1,565,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Kidney,kidney loop of Henle thin descending limb epithelial cell,L3,560,1,560,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone,neutrophil,L4,545,1,545,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Limb_muscle,mesenchymal stem cell,L2,542,1,542,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,"CD8-positive, alpha-beta T cell",L2,536,1,536,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,B cell,L2,533,1,533,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,mature NK T cell,L4,501,1,501,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,enterocyte of epithelium of small intestine,L2,501,1,501,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,erythroid progenitor cell,L2,498,1,498,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,monocyte,L2,471,1,471,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,macrophage,L4,465,1,465,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,kidney loop of Henle thick ascending limb epithelial cell,L3,463,1,463,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Tongue,fibroblast,L4,461,1,461,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,neutrophil,L4,458,1,458,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,"CD8-positive, alpha-beta T cell",L4,456,1,456,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,macrophage,L4,452,1,452,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Mammary_gland,"CD8-positive, alpha-beta T cell",L3,452,1,452,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,"CD8-positive, alpha-beta T cell",L2,448,1,448,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,renal alpha-intercalated cell,L3,439,1,439,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Limb_muscle,capillary endothelial cell,L2,439,1,439,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,plasma cell,L3,435,1,435,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Heart,vascular associated smooth muscle cell,L3,432,1,432,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone,monocyte,L4,431,1,431,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Uterus,"CD8-positive, alpha-beta T cell",L3,429,1,429,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,macrophage,L4,423,1,423,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,"CD8-positive, alpha-beta T cell",L3,415,1,415,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,mature NK T cell,L4,400,1,400,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,capillary endothelial cell,L1,398,1,398,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Spleen,"CD4-positive, alpha-beta T cell",L4,397,1,397,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,plasma cell,L2,387,1,387,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,"CD4-positive, alpha-beta T cell",L2,386,1,386,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,macrophage,L3,382,1,382,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,neutrophil,L3,381,1,381,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Colon,enterocyte of epithelium of large intestine,L2,380,1,380,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,alveolar macrophage,L1,377,1,377,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Heart,endothelial cell,L2,374,1,374,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,monocyte,L2,373,1,373,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,mesothelial cell,L2,373,1,373,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Mammary_gland,B cell,L3,372,1,372,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,erythroid progenitor cell,L4,370,1,370,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,"CD4-positive, alpha-beta T cell",L3,370,1,370,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bladder,bladder urothelial cell,L4,366,1,366,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Uterus,macrophage,L3,362,1,362,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,fibroblast,L4,360,1,360,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,macrophage,L4,356,1,356,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,fibroblast,L4,356,1,356,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,kidney proximal straight tubule epithelial cell,L4,345,1,345,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,"CD4-positive, alpha-beta T cell",L2,336,1,336,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,kidney loop of Henle thin descending limb epithelial cell,L2,335,1,335,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,monocyte,L4,333,1,333,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,"CD4-positive, alpha-beta T cell",L4,332,1,332,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,T cell,L4,329,1,329,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,vasa recta ascending limb cell,L2,328,1,328,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Mammary_gland,plasma cell,L3,328,1,328,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,capillary endothelial cell,L2,327,1,327,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,erythroid progenitor cell,L2,325,1,325,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,macrophage,L2,320,1,320,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,B cell,L2,320,1,320,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,"CD4-positive, alpha-beta T cell",L4,318,1,318,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,"CD4-positive, alpha-beta T cell",L3,316,1,316,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Brainstem,glutamatergic neuron,L2,305,1,305,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Uterus,myofibroblast cell,L3,303,1,303,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,fibroblast,L2,300,1,300,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,erythroid lineage cell,L4,292,1,292,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,B cell,L2,291,1,291,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Limb_muscle,"CD8-positive, alpha-beta T cell",L2,290,1,290,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,capillary endothelial cell,L3,290,1,290,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,kidney proximal straight tubule epithelial cell,L3,286,1,286,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Brain_cortex,capillary endothelial cell,L2,284,1,284,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,T cell,L4,284,1,284,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,"CD4-positive, alpha-beta T cell",L3,279,1,279,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,neutrophil,L2,276,1,276,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,"CD4-positive, alpha-beta T cell",L1,274,1,274,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Bone_marrow,plasma cell,L4,268,1,268,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,kidney loop of Henle thick ascending limb epithelial cell,L4,263,1,263,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,kidney loop of Henle thin descending limb epithelial cell,L4,262,1,262,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,hepatocyte,L2,261,1,261,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,dendritic cell,L4,260,1,260,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,monocyte,L2,254,1,254,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,T cell,L2,254,1,254,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,GABAergic neuron,L2,253,1,253,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Colon,enterocyte of epithelium of large intestine,L4,253,1,253,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,"CD4-positive, alpha-beta T cell",L2,252,1,252,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,monocyte,L3,252,1,252,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,plasma cell,L4,250,1,250,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,monocyte,L1,248,1,248,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,macrophage,L2,242,1,242,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,"CD8-positive, alpha-beta T cell",L2,239,1,239,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,vasa recta ascending limb cell,L4,239,1,239,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,epithelial cell,L2,238,1,238,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,"CD8-positive, alpha-beta T cell",L2,237,1,237,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,"CD8-positive, alpha-beta T cell",L4,236,1,236,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,endothelial cell of lymphatic vessel,L4,235,1,235,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,vascular associated smooth muscle cell,L2,231,1,231,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,myofibroblast cell,L4,226,1,226,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,B cell,L4,225,1,225,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,fat cell,L2,225,1,225,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,"CD8-positive, alpha-beta T cell",L3,224,1,224,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,monocyte,L2,221,1,221,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,GABAergic neuron,L1,220,1,220,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Bladder,vascular associated smooth muscle cell,L4,216,1,216,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,"CD4-positive, alpha-beta T cell",L2,214,1,214,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Skin,dendritic cell,L4,214,1,214,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Limb_muscle,B cell,L2,213,1,213,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,macrophage,L2,212,1,212,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,neutrophil,L3,210,1,210,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,"CD4-positive, alpha-beta T cell",L2,210,1,210,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,"CD8-positive, alpha-beta T cell",L4,203,1,203,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Colon,"CD8-positive, alpha-beta T cell",L2,197,1,197,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,B cell,L4,197,1,197,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,fibroblast of lung,L3,196,1,196,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bladder,vascular associated smooth muscle cell,L2,194,1,194,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,natural killer cell,L1,194,1,194,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Fat,mesothelial cell,L2,192,1,192,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,mature NK T cell,L2,192,1,192,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,hepatocyte,L4,191,1,191,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,B cell,L4,189,1,189,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,macrophage,L2,188,1,188,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Uterus,epithelial cell of uterus,L3,188,1,188,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,"CD8-positive, alpha-beta T cell",L2,183,1,183,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,T cell,L2,183,1,183,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,macrophage,L4,183,1,183,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,granulocyte monocyte progenitor cell,L2,182,1,182,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,monocyte,L4,182,1,182,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,oligodendrocyte,L1,182,1,182,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Small_intestine,natural killer cell,L2,181,1,181,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,vasa recta descending limb cell,L3,178,1,178,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone,erythroid progenitor cell,L4,173,1,173,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,T cell,L4,173,1,173,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,"CD4-positive, alpha-beta T cell",L3,171,1,171,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,capillary endothelial cell,L2,170,1,170,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,kidney loop of Henle thin ascending limb epithelial cell,L3,167,1,167,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,"CD4-positive, alpha-beta T cell",L4,165,1,165,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,natural killer cell,L3,164,1,164,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,type II pneumocyte,L2,163,1,163,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,"CD8-positive, alpha-beta T cell",L4,163,1,163,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,astrocyte,L1,161,1,161,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Bladder,"CD4-positive, alpha-beta T cell",L4,160,1,160,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,plasma cell,L4,159,1,159,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,macrophage,L4,157,1,157,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,mature NK T cell,L3,153,1,153,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,kidney loop of Henle thin ascending limb epithelial cell,L2,151,1,151,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,vasa recta descending limb cell,L4,151,1,151,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,oligodendrocyte precursor cell,L1,150,1,150,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,alveolar macrophage,L3,150,1,150,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bladder,vein endothelial cell,L2,149,1,149,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,fibroblast,L4,149,1,149,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Limb_muscle,macrophage,L2,148,1,148,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,erythroid lineage cell,L1,146,1,146,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,endothelial cell of artery,L4,143,1,143,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Colon,"CD8-positive, alpha-beta T cell",L4,141,1,141,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,macrophage,L1,139,1,139,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Kidney,natural killer cell,L4,139,1,139,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,endothelial cell of hepatic sinusoid,L4,138,1,138,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,monocyte,L2,137,1,137,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brainstem,astrocyte,L4,136,1,136,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,myofibroblast cell,L2,136,1,136,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,monocyte,L2,135,1,135,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,endothelial cell of lymphatic vessel,L2,130,1,130,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,epithelial cell of small intestine,L2,130,1,130,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,macrophage,L2,130,1,130,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,B cell,L4,129,1,129,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,plasma cell,L4,129,1,129,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,plasma cell,L2,129,1,129,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,conventional dendritic cell,L4,125,1,125,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Colon,epithelial cell of large intestine,L4,123,1,123,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Heart,fibroblast,L4,123,1,123,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,oligodendrocyte,L4,122,1,122,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Tongue,capillary endothelial cell,L4,122,1,122,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,B cell,L3,121,1,121,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,kidney loop of Henle thin ascending limb epithelial cell,L4,121,1,121,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,macrophage,L4,120,1,120,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,myofibroblast cell,L2,120,1,120,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,"CD8-positive, alpha-beta T cell",L4,120,1,120,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,macrophage,L2,120,1,120,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Tongue,macrophage,L4,120,1,120,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,monocyte,L3,119,1,119,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,plasma cell,L3,117,1,117,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,dendritic cell,L4,117,1,117,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,platelet,L1,115,1,115,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Fat,vascular associated smooth muscle cell,L2,115,1,115,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brainstem,capillary endothelial cell,L2,114,1,114,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,macrophage,L4,113,1,113,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,glomerular endothelial cell,L3,113,1,113,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Mammary_gland,dendritic cell,L3,113,1,113,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,"CD4-positive, alpha-beta T cell",L4,112,1,112,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,pancreatic ductal cell,L4,110,1,110,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,chondrocyte,L4,107,1,107,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,macrophage,L4,107,1,107,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,ependymal cell,L2,107,1,107,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Uterus,neutrophil,L3,105,1,105,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Limb_muscle,pericyte cell,L2,104,1,104,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,pancreatic B cell,L2,104,1,104,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Heart,endothelial cell,L3,103,1,103,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,glomerular endothelial cell,L4,103,1,103,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,"CD4-positive, alpha-beta T cell",L4,101,1,101,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Heart,endothelial cell,L4,101,1,101,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,mature NK T cell,L4,101,1,101,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Trachea,basal cell of epithelium of trachea,L4,101,1,101,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,megakaryocyte progenitor cell,L1,100,1,100,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Spleen,natural killer cell,L4,100,1,100,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,"CD8-positive, alpha-beta T cell",L4,99,1,99,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,monocyte,L2,99,1,99,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,type II pneumocyte,L3,99,1,99,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Small_intestine,fibroblast,L2,98,1,98,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,neutrophil,L4,96,1,96,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,oligodendrocyte,L2,96,1,96,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,plasma cell,L2,96,1,96,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Heart,regular ventricular cardiac myocyte,L2,96,1,96,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,plasma cell,L4,96,1,96,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,vein endothelial cell,L4,95,1,95,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,"CD8-positive, alpha-beta T cell",L4,94,1,94,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Heart,cardiomyocyte,L2,94,1,94,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Heart,vascular associated smooth muscle cell,L4,93,1,93,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,pancreatic ductal cell,L2,92,1,92,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,monocyte,L4,91,1,91,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Mammary_gland,natural killer cell,L3,89,1,89,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,type II pneumocyte,L1,88,1,88,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,"CD8-positive, alpha-beta T cell",L1,87,1,87,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Brainstem,vascular associated smooth muscle cell,L2,86,1,86,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Limb_muscle,skeletal muscle satellite stem cell,L2,86,1,86,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,vasa recta descending limb cell,L2,85,1,85,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Heart,vascular associated smooth muscle cell,L2,84,1,84,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,fibroblast,L3,84,1,84,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Fat,pericyte cell,L2,83,1,83,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,neutrophil,L4,83,1,83,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,renal principal cell,L4,83,1,83,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,pancreatic A cell,L2,83,1,83,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Skin,melanocyte,L4,83,1,83,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,monocyte,L4,82,1,82,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,neutrophil,L3,82,1,82,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bladder,capillary endothelial cell,L4,81,1,81,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,B cell,L3,81,1,81,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,monocyte,L3,81,1,81,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,mature NK T cell,L4,81,1,81,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,hematopoietic precursor cell,L1,80,1,80,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Kidney,kidney distal convoluted tubule epithelial cell,L4,79,1,79,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,conventional dendritic cell,L3,78,1,78,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,hematopoietic precursor cell,L2,77,1,77,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,"CD4-positive, alpha-beta T cell",L2,74,1,74,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,capillary endothelial cell,L2,74,1,74,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,innate lymphoid cell,L4,74,1,74,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,capillary endothelial cell,L2,73,1,73,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brainstem,choroid plexus epithelial cell,L4,73,1,73,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,type I pneumocyte,L3,72,1,72,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Mammary_gland,macrophage,L3,72,1,72,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,natural killer cell,L3,71,1,71,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,macrophage,L3,71,1,71,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,dendritic cell,L3,70,1,70,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,epithelial cell of uterus,L2,70,1,70,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,"CD8-positive, alpha-beta T cell",L1,69,1,69,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Pancreas,natural killer cell,L4,69,1,69,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Skin,melanocyte,L2,69,1,69,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Tongue,skeletal muscle satellite stem cell,L4,69,1,69,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,plasma cell,L2,68,1,68,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Uterus,natural killer cell,L3,68,1,68,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone,hematopoietic precursor cell,L2,67,1,67,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brainstem,macrophage,L2,67,1,67,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,type I pneumocyte,L4,67,1,67,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Uterus,fibroblast,L3,67,1,67,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone,macrophage,L2,66,1,66,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,glutamatergic neuron,L2,66,1,66,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,pericyte cell,L1,66,1,66,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Brain_cortex,vascular associated smooth muscle cell,L1,66,1,66,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Brainstem,capillary endothelial cell,L4,66,1,66,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,oligodendrocyte,L2,66,1,66,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,natural killer cell,L2,65,1,65,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,plasmacytoid dendritic cell,L4,65,1,65,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,neutrophil,L2,65,1,65,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,dendritic cell,L4,64,1,64,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,astrocyte,L2,63,1,63,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,type I pneumocyte,L1,63,1,63,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,pericyte cell,L4,62,1,62,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,plasma cell,L3,61,1,61,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,macrophage,L3,61,1,61,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,plasma cell,L4,61,1,61,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,macrophage,L2,60,1,60,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Hypothalamus_Pituitary,plasma cell,L4,60,1,60,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,"CD4-positive, alpha-beta T cell",L2,60,1,60,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,"CD8-positive, alpha-beta T cell",L2,60,1,60,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,pancreatic acinar cell,L4,60,1,60,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Tongue,vascular associated smooth muscle cell,L4,60,1,60,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,"CD8-positive, alpha-beta T cell",L4,59,1,59,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,macula densa epithelial cell,L3,59,1,59,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Testes,spermatogonium,L4,59,1,59,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,renal alpha-intercalated cell,L4,58,1,58,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,small intestine goblet cell,L2,58,1,58,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,B cell,L3,57,1,57,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Brain_cortex,neutrophil,L2,57,1,57,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Hypothalamus_Pituitary,erythroid progenitor cell,L4,57,1,57,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,monocyte,L3,56,1,56,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone,hematopoietic precursor cell,L4,55,1,55,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Colon,large intestine goblet cell,L2,55,1,55,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Diaphragm,capillary endothelial cell,L2,55,1,55,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,dendritic cell,L4,55,1,55,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,endothelial cell of lymphatic vessel,L2,55,1,55,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Aorta,endothelial cell,L2,54,1,54,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Heart,erythroid lineage cell,L3,54,1,54,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,pericyte cell,L2,54,1,54,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,capillary endothelial cell,L2,54,1,54,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,endothelial cell of artery,L4,53,1,53,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,ependymal cell,L4,53,1,53,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,monocyte,L4,53,1,53,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,natural killer cell,L4,53,1,53,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,fibroblast,L4,53,1,53,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,natural killer cell,L3,53,1,53,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Limb_muscle,neutrophil,L2,52,1,52,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,endothelial cell of hepatic sinusoid,L3,52,1,52,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Blood,"CD8-positive, alpha-beta T cell",L3,51,1,51,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Brainstem,oligodendrocyte precursor cell,L4,51,1,51,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Limb_muscle,tendon cell,L2,51,1,51,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,macrophage,L2,50,1,50,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,vascular associated smooth muscle cell,L2,50,1,50,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,endothelial cell of hepatic sinusoid,L2,50,1,50,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,hematopoietic precursor cell,L4,49,1,49,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,M cell of gut,L2,49,1,49,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brainstem,vascular associated smooth muscle cell,L4,48,1,48,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,natural killer cell,L3,48,1,48,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,capillary endothelial cell,L4,48,1,48,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Tongue,endothelial cell of lymphatic vessel,L4,48,1,48,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Colon,mesothelial cell,L2,47,1,47,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,renal principal cell,L3,47,1,47,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Limb_muscle,vein endothelial cell,L2,47,1,47,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,mature NK T cell,L2,47,1,47,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,innate lymphoid cell,L4,47,1,47,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,T cell,L4,46,1,46,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Eye_retina,ON-bipolar cell,L4,46,1,46,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,mature NK T cell,L2,46,1,46,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,glomerular endothelial cell,L2,46,1,46,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brainstem,oligodendrocyte,L4,45,1,45,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Limb_muscle,fast muscle cell,L2,45,1,45,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,erythroid lineage cell,L2,45,1,45,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,B cell,L4,44,1,44,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,mature NK T cell,L4,44,1,44,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,capillary endothelial cell,L4,44,1,44,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,natural killer cell,L2,44,1,44,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,plasma cell,L3,44,1,44,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,conventional dendritic cell,L4,44,1,44,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,"CD4-positive, alpha-beta T cell",L3,43,1,43,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,natural killer cell,L2,43,1,43,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,plasmacytoid dendritic cell,L4,43,1,43,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,natural killer cell,L4,43,1,43,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Trachea,basal cell of epithelium of trachea,L2,43,1,43,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Heart,fibroblast,L2,42,1,42,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,fibroblast,L3,42,1,42,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Trachea,neutrophil,L2,42,1,42,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,vein endothelial cell,L4,41,1,41,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,granulocyte monocyte progenitor cell,L4,41,1,41,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,dendritic cell,L3,41,1,41,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Mammary_gland,capillary endothelial cell,L3,41,1,41,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Mammary_gland,vein endothelial cell,L3,41,1,41,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,B cell,L2,40,1,40,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,fibroblast,L2,40,1,40,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,kidney distal convoluted tubule epithelial cell,L3,40,1,40,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,mature NK T cell,L4,40,1,40,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,plasmacytoid dendritic cell,L3,40,1,40,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Small_intestine,neutrophil,L2,40,1,40,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,erythroid progenitor cell,L2,40,1,40,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,capillary endothelial cell,L4,39,1,39,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,"CD4-positive, alpha-beta T cell",L4,39,1,39,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,vascular associated smooth muscle cell,L3,39,1,39,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bladder,endothelial cell of artery,L2,38,1,38,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,pericyte cell,L2,38,1,38,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,erythroid lineage cell,L3,38,1,38,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Blood,B cell,L2,37,1,37,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,fibroblast of lung,L1,37,1,37,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Small_intestine,smooth muscle cell,L2,37,1,37,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,natural killer cell,L2,37,1,37,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,endothelial cell of lymphatic vessel,L4,36,1,36,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,renal principal cell,L2,36,1,36,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,"CD8-positive, alpha-beta T cell",L3,36,1,36,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Small_intestine,macrophage,L4,36,1,36,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,leptomeningeal cell,L2,35,1,35,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,endothelial cell of artery,L2,35,1,35,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Heart,neutrophil,L3,35,1,35,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Hypothalamus_Pituitary,astrocyte,L4,35,1,35,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,mature NK T cell,L2,35,1,35,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,natural killer cell,L2,35,1,35,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Tongue,myelinating Schwann cell,L4,35,1,35,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,macrophage,L4,34,1,34,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,neutrophil,L1,34,1,34,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Fat,vein endothelial cell,L2,34,1,34,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Heart,pericyte cell,L2,34,1,34,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,plasma cell,L4,34,1,34,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,plasma cell,L4,34,1,34,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,myofibroblast cell,L4,34,1,34,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,vascular associated smooth muscle cell,L4,33,1,33,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,natural killer cell,L4,33,1,33,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,pericyte cell,L2,33,1,33,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,macula densa epithelial cell,L4,33,1,33,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Limb_muscle,plasma cell,L2,33,1,33,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,B cell,L2,32,1,32,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,hematopoietic precursor cell,L3,32,1,32,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Brainstem,neutrophil,L2,32,1,32,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,endothelial cell of lymphatic vessel,L4,32,1,32,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,vein endothelial cell,L2,32,1,32,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,capillary endothelial cell,L1,31,1,31,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Small_intestine,small intestine goblet cell,L4,31,1,31,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Tongue,dendritic cell,L4,31,1,31,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,granulocyte monocyte progenitor cell,L4,30,1,30,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,granulocyte monocyte progenitor cell,L2,30,1,30,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,mature NK T cell,L2,30,1,30,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,ependymal cell,L1,30,1,30,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Kidney,innate lymphoid cell,L3,30,1,30,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,B cell,L1,30,1,30,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Small_intestine,dendritic cell,L4,30,1,30,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,vein endothelial cell,L2,29,1,29,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,monocyte,L3,29,1,29,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,"CD4-positive, alpha-beta T cell",L2,29,1,29,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,plasma cell,L2,29,1,29,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,"CD8-positive, alpha-beta T cell",L2,29,1,29,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,mesothelial cell,L4,28,1,28,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,"CD4-positive, alpha-beta T cell",L4,28,1,28,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,osteoblast,L4,28,1,28,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,GABAergic neuron,L2,28,1,28,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brainstem,pericyte cell,L2,28,1,28,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,smooth muscle cell,L2,28,1,28,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Hypothalamus_Pituitary,capillary endothelial cell,L4,28,1,28,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,renal beta-intercalated cell,L3,28,1,28,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bladder,non-myelinating Schwann cell,L4,27,1,27,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,T cell,L3,27,1,27,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,plasmacytoid dendritic cell,L4,27,1,27,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,fat cell,L4,27,1,27,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,granulocyte monocyte progenitor cell,L4,27,1,27,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,myofibroblast cell,L3,27,1,27,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,renal beta-intercalated cell,L4,27,1,27,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,plasma cell,L2,27,1,27,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,erythroid progenitor cell,L3,27,1,27,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,plasmacytoid dendritic cell,L4,27,1,27,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Tongue,stromal cell,L4,27,1,27,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,plasma cell,L2,26,1,26,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,erythroid lineage cell,L2,26,1,26,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Mammary_gland,monocyte,L3,26,1,26,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,conventional dendritic cell,L4,26,1,26,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Skin,"CD8-positive, alpha-beta T cell",L4,26,1,26,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,fat cell,L2,25,1,25,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Hypothalamus_Pituitary,hematopoietic precursor cell,L4,25,1,25,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,conventional dendritic cell,L3,25,1,25,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Mammary_gland,T cell,L3,25,1,25,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,mesothelial cell,L4,25,1,25,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Trachea,fibroblast,L2,25,1,25,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Trachea,secretory cell,L4,25,1,25,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,"CD8-positive, alpha-beta T cell",L2,24,1,24,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,monocyte,L4,24,1,24,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,osteoblast,L2,24,1,24,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,"CD8-positive, alpha-beta T cell",L3,24,1,24,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,granulocyte monocyte progenitor cell,L3,24,1,24,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,megakaryocyte progenitor cell,L2,24,1,24,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,dendritic cell,L4,24,1,24,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,kidney distal convoluted tubule epithelial cell,L2,24,1,24,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Limb_muscle,fat cell,L2,24,1,24,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,M cell of gut,L4,24,1,24,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,mature NK T cell,L3,24,1,24,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Aorta,neutrophil,L2,23,1,23,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,conventional dendritic cell,L4,23,1,23,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,plasmacytoid dendritic cell,L4,23,1,23,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,non-myelinating Schwann cell,L2,23,1,23,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brainstem,pericyte cell,L4,23,1,23,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,kidney loop of Henle thick ascending limb epithelial cell,L2,23,1,23,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,B cell,L4,23,1,23,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,intrahepatic bile duct epithelial cell,L4,23,1,23,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,T cell,L2,23,1,23,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,fibroblast,L1,23,1,23,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Pancreas,T cell,L4,23,1,23,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,plasmacytoid dendritic cell,L2,22,1,22,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,ependymal cell,L4,22,1,22,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,vascular associated smooth muscle cell,L4,22,1,22,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Heart,erythroid lineage cell,L4,22,1,22,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,mature NK T cell,L4,21,1,21,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,glutamatergic neuron,L1,21,1,21,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Colon,intestinal enteroendocrine cell,L2,21,1,21,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,neutrophil,L4,21,1,21,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,fibroblast,L4,21,1,21,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Liver,conventional dendritic cell,L4,21,1,21,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,erythroid lineage cell,L1,21,1,21,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Small_intestine,intestinal tuft cell,L2,21,1,21,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,megakaryocyte progenitor cell,L4,20,1,20,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,dendritic cell,L3,20,1,20,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Brain_cortex,ependymal cell,L2,20,1,20,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Limb_muscle,endothelial cell of lymphatic vessel,L2,20,1,20,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Mammary_gland,endothelial cell of lymphatic vessel,L3,20,1,20,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Trachea,fibroblast,L4,20,1,20,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,astrocyte,L2,19,1,19,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,dendritic cell,L2,19,1,19,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Hypothalamus_Pituitary,somatotroph,L4,19,1,19,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Limb_muscle,reticular cell,L2,19,1,19,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,mature NK T cell,L4,19,1,19,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,mesothelial cell,L2,19,1,19,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,endothelial cell of sinusoid,L4,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,macrophage,L3,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Brain_cortex,astrocyte,L4,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,endothelial cell of artery,L4,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,granulosa cell,L2,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,pancreatic acinar cell,L2,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,kidney loop of Henle epithelial cell,L3,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Limb_muscle,slow muscle cell,L2,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,B cell,L2,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,intestinal enteroendocrine cell,L2,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Trachea,brush cell of trachea,L2,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Trachea,secretory cell,L2,18,1,18,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,preosteoblast,L4,17,1,17,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,urothelial cell,L2,17,1,17,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,stromal cell,L2,17,1,17,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Limb_muscle,vascular associated smooth muscle cell,L2,17,1,17,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,neutrophil,L4,17,1,17,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,lung ciliated cell,L4,17,1,17,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,endothelial cell of lymphatic vessel,L2,17,1,17,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,pancreatic B cell,L4,17,1,17,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Testes,macrophage,L4,17,1,17,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,dendritic cell,L4,16,1,16,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,dendritic cell,L2,16,1,16,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,oligodendrocyte,L4,16,1,16,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,vascular associated smooth muscle cell,L4,16,1,16,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,non-myelinating Schwann cell,L4,16,1,16,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,myofibroblast cell,L4,16,1,16,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,non-myelinating Schwann cell,L1,16,1,16,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,vein endothelial cell,L1,16,1,16,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Pancreas,plasmacytoid dendritic cell,L4,16,1,16,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,non-myelinating Schwann cell,L4,16,1,16,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Tongue,non-myelinating Schwann cell,L4,16,1,16,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,"CD8-positive, alpha-beta T cell",L2,15,1,15,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,basophil,L2,15,1,15,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,megakaryocyte progenitor cell,L4,15,1,15,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,oligodendrocyte precursor cell,L4,15,1,15,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,mature NK T cell,L2,15,1,15,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,myofibroblast cell,L3,15,1,15,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,type I pneumocyte,L2,15,1,15,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,vascular associated smooth muscle cell,L2,15,1,15,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Tongue,tendon cell,L4,15,1,15,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Uterus,mature NK T cell,L3,15,1,15,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Uterus,smooth muscle cell,L3,15,1,15,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Blood,plasma cell,L3,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone,conventional dendritic cell,L2,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,macrophage,L4,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,natural killer cell,L3,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,plasmacytoid dendritic cell,L3,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Fat,"CD8-positive, alpha-beta T cell",L4,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Heart,regular atrial cardiac myocyte,L2,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,innate lymphoid cell,L4,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,T cell,L1,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,eosinophil,L1,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Pancreas,reticular cell,L4,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,innate lymphoid cell,L2,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,dendritic cell,L3,14,1,14,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Blood,B cell,L3,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone,fibroblast,L4,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,glutamatergic neuron,L4,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,mesothelial cell,L4,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,vein endothelial cell,L4,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,mature NK T cell,L3,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,renal alpha-intercalated cell,L2,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,reticular cell,L2,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,conventional dendritic cell,L2,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,endothelial cell of lymphatic vessel,L3,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,granulocyte monocyte progenitor cell,L1,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,vascular associated smooth muscle cell,L3,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,vein endothelial cell,L2,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,endothelial cell of artery,L2,13,1,13,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,"CD8-positive, alpha-beta T cell",L4,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,natural killer cell,L4,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,endothelial cell of sinusoid,L4,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Eye_retina,macrophage,L4,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,pericyte cell,L4,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,reticular cell,L2,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,plasmacytoid dendritic cell,L4,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,fibroblast of lung,L2,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,hematopoietic precursor cell,L1,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,vascular associated smooth muscle cell,L4,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Mammary_gland,mature NK T cell,L3,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Mammary_gland,neutrophil,L3,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,vascular associated smooth muscle cell,L4,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Skin,epithelial cell of sweat gland,L4,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,non-myelinating Schwann cell,L2,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Tongue,pericyte cell,L4,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Trachea,neutrophil,L4,12,1,12,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Aorta,vascular associated smooth muscle cell,L2,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,mesothelial cell,L2,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,erythroid progenitor cell,L1,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Bone,dendritic cell,L2,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,megakaryocyte progenitor cell,L2,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,vein endothelial cell,L1,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Fat,non-myelinating Schwann cell,L2,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Hypothalamus_Pituitary,B cell,L4,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,conventional dendritic cell,L4,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,fat cell,L2,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,renal beta-intercalated cell,L2,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,brush cell of bronchus,L4,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,vein endothelial cell,L3,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Skin,dendritic cell,L2,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,intestinal enteroendocrine cell,L4,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,T cell,L2,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Tongue,basophil,L4,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Uterus,endothelial cell of artery,L3,11,1,11,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bladder,smooth muscle cell,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,conventional dendritic cell,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,preosteoblast,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,stromal cell,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,conventional dendritic cell,L2,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,natural killer cell,L2,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,natural killer cell,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Heart,cardiomyocyte,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,corticotroph,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,conventional dendritic cell,L2,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,endothelial cell of lymphatic vessel,L2,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,plasmacytoid dendritic cell,L3,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,podocyte,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Limb_muscle,erythroid lineage cell,L2,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,monocyte,L2,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,neutrophil,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,non-myelinating Schwann cell,L2,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,epithelial cell of small intestine,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,conventional dendritic cell,L2,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Tongue,vein endothelial cell,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Trachea,chondrocyte,L4,10,1,10,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,basophil,L4,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,dendritic cell,L2,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,innate lymphoid cell,L2,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,plasma cell,L2,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,T cell,L2,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,leptomeningeal cell,L4,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,lactotroph,L4,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,megakaryocyte progenitor cell,L4,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,thyrotroph,L4,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,pericyte cell,L2,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,endothelial cell of lymphatic vessel,L2,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,lung ciliated cell,L1,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Pancreas,pancreatic A cell,L4,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,endothelial cell of artery,L2,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Uterus,pericyte cell,L3,9,1,9,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Diaphragm,neutrophil,L2,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Heart,cardiomyocyte,L3,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Heart,neutrophil,L2,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,endothelial cell of lymphatic vessel,L3,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Limb_muscle,mature NK T cell,L2,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,B cell,L2,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,erythroid progenitor cell,L1,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Mammary_gland,conventional dendritic cell,L3,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Skin,vein endothelial cell,L4,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,endothelial cell of lymphatic vessel,L4,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,mesothelial cell,L4,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,conventional dendritic cell,L3,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,plasmacytoid dendritic cell,L3,8,1,8,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone,capillary endothelial cell,L4,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,conventional dendritic cell,L2,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,leptomeningeal cell,L1,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Brainstem,leptomeningeal cell,L2,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Colon,mesothelial cell,L4,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,tendon cell,L2,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Hypothalamus_Pituitary,pericyte cell,L4,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,plasmacytoid dendritic cell,L4,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,urothelial cell,L4,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,"CD4-positive, alpha-beta T cell",L2,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,fibroblast,L2,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,natural killer cell,L3,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Uterus,vascular associated smooth muscle cell,L3,7,1,7,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Brain_cortex,oligodendrocyte precursor cell,L2,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,pericyte cell,L4,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,erythroid lineage cell,L2,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brainstem,leptomeningeal cell,L4,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,vein endothelial cell,L2,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,plasmacytoid dendritic cell,L2,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,podocyte,L2,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,erythroid lineage cell,L2,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,erythroid lineage cell,L3,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,hepatocyte,L3,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,mesothelial cell,L3,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,B cell,L3,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Mammary_gland,fibroblast,L3,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,pericyte cell,L4,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,smooth muscle cell,L4,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,vascular associated smooth muscle cell,L2,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Tongue,endothelial cell of artery,L4,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Uterus,vein endothelial cell,L3,6,1,6,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bladder,B cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,fat cell,L2,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,myelinating Schwann cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,B cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,natural killer cell,L2,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,vascular associated smooth muscle cell,L2,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,basophil,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,conventional dendritic cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,mature NK T cell,L3,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,osteoblast,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,non-myelinating Schwann cell,L1,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Eye_retina,retinal cone cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,endothelial cell of lymphatic vessel,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,mature NK T cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Heart,plasma cell,L3,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Hypothalamus_Pituitary,leptomeningeal cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,erythroid progenitor cell,L2,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,mesothelial cell,L3,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,podocyte,L3,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,stromal cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,vascular associated smooth muscle cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Limb_muscle,basophil,L2,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,B cell,L2,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,club cell,L3,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,lung ciliated cell,L2,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,mesothelial cell,L3,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,natural killer cell,L1,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,pericyte cell,L1,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Mammary_gland,stromal cell,L3,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,non-myelinating Schwann cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,stromal cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Pancreas,vein endothelial cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,capillary endothelial cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,eosinophil,L2,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,intestinal tuft cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Tongue,fast muscle cell,L4,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Trachea,secretory cell,L3,5,1,5,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Aorta,fat cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Aorta,fibroblast,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,capillary endothelial cell,L1,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Blood,erythroid lineage cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,mature NK T cell,L1,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Bone,"CD4-positive, alpha-beta T cell",L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,fibroblast,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,myelinating Schwann cell,L4,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,conventional dendritic cell,L3,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,megakaryocyte progenitor cell,L3,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Brain_cortex,erythroid lineage cell,L1,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Brain_cortex,erythroid lineage cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Colon,epithelial cell of large intestine,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Colon,fibroblast,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Diaphragm,mesenchymal stem cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Eye_retina,OFF-bipolar cell,L4,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,B cell,L4,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,basophil,L4,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Heart,erythroid lineage cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Heart,neutrophil,L4,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,conventional dendritic cell,L4,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,ependymal cell,L4,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,fibroblast,L4,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,gonadotroph,L4,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,kidney proximal convoluted tubule epithelial cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,urothelial cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,urothelial cell,L3,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,fibroblast,L3,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,fibroblast,L4,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,conventional dendritic cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,megakaryocyte progenitor cell,L1,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,mesothelial cell,L1,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Mammary_gland,endothelial cell of artery,L3,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Mammary_gland,vascular associated smooth muscle cell,L3,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Pancreas,mature NK T cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Skin,vein endothelial cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,conventional dendritic cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,pericyte cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,dendritic cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,hematopoietic precursor cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Testes,capillary endothelial cell,L4,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Tongue,basophil,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Tongue,dendritic cell,L2,4,1,4,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,basophil,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,pericyte cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,plasma cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,plasmacytoid dendritic cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,mature NK T cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,mesothelial cell,L3,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Blood,plasma cell,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,non-myelinating Schwann cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,tendon cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,endothelial cell of sinusoid,L3,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,erythroid progenitor cell,L3,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Brainstem,B cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Diaphragm,pericyte cell,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,endothelial cell of lymphatic vessel,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,non-myelinating Schwann cell,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Limb_muscle,endothelial cell of artery,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,intrahepatic bile duct epithelial cell,L3,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,mesothelial cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,basophil,L1,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,club cell,L1,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,club cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,dendritic cell,L1,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,pericyte cell,L3,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,plasma cell,L1,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,vascular associated smooth muscle cell,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,conventional dendritic cell,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,pancreatic D cell,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Pancreas,pancreatic D cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,B cell,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,conventional dendritic cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,endothelial cell of artery,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,eosinophil,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,mature NK T cell,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,vein endothelial cell,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,hematopoietic precursor cell,L3,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,hematopoietic precursor cell,L4,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Trachea,ciliated cell,L2,3,1,3,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Aorta,"CD8-positive, alpha-beta T cell",L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,endothelial cell of lymphatic vessel,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bladder,innate lymphoid cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,neutrophil,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bladder,plasmacytoid dendritic cell,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,basophil,L1,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Blood,conventional dendritic cell,L1,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Blood,plasma cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,platelet,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,B cell,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,basophil,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,endothelial cell of sinusoid,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone,plasmacytoid dendritic cell,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,eosinophil,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone_marrow,preosteoblast,L3,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Brain_cortex,B cell,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brain_cortex,B cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,glutamatergic neuron,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,GABAergic neuron,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,choroid plexus epithelial cell,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brainstem,erythroid lineage cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,myelinating Schwann cell,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Brainstem,myelinating Schwann cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,oligodendrocyte precursor cell,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Colon,fibroblast,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Colon,intestinal enteroendocrine cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Diaphragm,macrophage,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Eye_retina,Muller cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Eye_retina,erythroid lineage cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Eye_retina,retina horizontal cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,T cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,basophil,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Fat,conventional dendritic cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,erythroid lineage cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Fat,plasma cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,endothelial cell of sinusoid,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,T cell,L3,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,basal cell of epithelium of bronchus,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,conventional dendritic cell,L3,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,lung ciliated cell,L3,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,mature NK T cell,L1,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,mesothelial cell,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,myelinating Schwann cell,L1,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,platelet,L1,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Pancreas,fat cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Skin,"CD8-positive, alpha-beta T cell",L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Skin,endothelial cell of artery,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,basophil,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,T cell,L3,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,erythroid lineage cell,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,mesothelial cell,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Spleen,plasmacytoid dendritic cell,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Tongue,macrophage,L2,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Trachea,brush cell of trachea,L4,2,1,2,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Blood,conventional dendritic cell,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Blood,hematopoietic precursor cell,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Blood,mature NK T cell,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Blood,mesothelial cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Blood,plasma cell,L1,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Bone,fat cell,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Bone,mature NK T cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,basophil,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,endothelial cell of sinusoid,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,eosinophil,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,fat cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,fibroblast,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Bone_marrow,fibroblast,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Bone_marrow,fibroblast,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brain_cortex,erythroid lineage cell,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,neutrophil,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Brainstem,non-myelinating Schwann cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Colon,neutrophil,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Diaphragm,erythroid lineage cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Diaphragm,skeletal muscle satellite stem cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Eye_retina,neutrophil,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Heart,mesothelial cell,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Heart,regular ventricular cardiac myocyte,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,GABAergic neuron,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,basophil,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Hypothalamus_Pituitary,vascular associated smooth muscle cell,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Kidney,basophil,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,capillary endothelial cell,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,dendritic cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,granulocyte monocyte progenitor cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,innate lymphoid cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Kidney,non-myelinating Schwann cell,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Kidney,stromal cell,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,basophil,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,basophil,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,dendritic cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,hematopoietic precursor cell,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Liver,intrahepatic bile duct epithelial cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,mesothelial cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Liver,plasmacytoid dendritic cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,basal cell of epithelium of bronchus,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,basophil,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Lung,brush cell of bronchus,L1,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,brush cell of bronchus,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,conventional dendritic cell,L1,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,endothelial cell of lymphatic vessel,L1,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,mature NK T cell,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,myofibroblast cell,L1,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Lung,pericyte cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Lung,platelet,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Lung,vascular associated smooth muscle cell,L1,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,9,Male
+Pancreas,pancreatic PP cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Skin,endothelial cell of artery,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Skin,epithelial cell of sweat gland,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Skin,innate lymphoid cell,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,basophil,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,dendritic cell,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,interstitial cell of Cajal,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Small_intestine,vascular associated smooth muscle cell,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Small_intestine,vein endothelial cell,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Spleen,granulocyte monocyte progenitor cell,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Spleen,platelet,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Testes,mesothelial cell,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Tongue,fibroblast,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Trachea,chondrocyte,L2,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,10,Female
+Trachea,ciliated cell,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Trachea,ciliated cell,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Trachea,lung neuroendocrine cell,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Trachea,neutrophil,L3,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Female
+Trachea,plasmacytoid dendritic cell,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male
+Trachea,vascular associated smooth muscle cell,L4,1,1,1,False,False,LCA_complete_wRaw_toPublish.h5ad,11,Male

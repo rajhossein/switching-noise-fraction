@@ -1,0 +1,107 @@
+tissue,cell_type,donor,n_cells,family,compartment,age,sex
+Heart,cardiac endothelial cell,TSP12,2557,endothelial,endothelial,74,M
+Fat,endothelial cell,TSP10,1789,endothelial,endothelial,33,M
+Fat,endothelial cell,TSP14,1876,endothelial,endothelial,59,M
+Pancreas,endothelial cell,TSP9,1835,endothelial,endothelial,37,M
+Uterus,endothelial cell,TSP4,2059,endothelial,endothelial,38,F
+Vasculature,endothelial cell,TSP2,1274,endothelial,endothelial,61,F
+Muscle,endothelial cell of vascular tree,TSP2,2338,endothelial,endothelial,61,F
+Thymus,vein endothelial cell,TSP14,1442,endothelial,endothelial,59,M
+Lung,basal cell,TSP2,2016,basal,epithelial,61,F
+Tongue,basal cell,TSP7,4715,basal,epithelial,69,F
+Trachea,basal cell,TSP2,3798,basal,epithelial,61,F
+Prostate,basal cell of prostate epithelium,TSP8,3143,basal,epithelial,56,M
+Salivary_Gland,acinar cell of salivary gland,TSP14,8346,tissue-specific,epithelial,59,M
+Salivary_Gland,acinar cell of salivary gland,TSP7,1801,tissue-specific,epithelial,69,F
+Bladder,bladder urothelial cell,TSP1,1784,tissue-specific,epithelial,59,F
+Bladder,bladder urothelial cell,TSP14,1278,tissue-specific,epithelial,59,M
+Eye,conjunctival epithelial cell,TSP15,1339,tissue-specific,epithelial,46,M
+Eye,conjunctival epithelial cell,TSP3,2153,tissue-specific,epithelial,57,F
+Eye,conjunctival epithelial cell,TSP5,1079,tissue-specific,epithelial,40,F
+Eye,corneal epithelial cell,TSP15,1445,tissue-specific,epithelial,46,M
+Salivary_Gland,duct epithelial cell,TSP14,1572,tissue-specific,epithelial,59,M
+Large_Intestine,enterocyte of epithelium of large intestine,TSP14,2764,tissue-specific,epithelial,59,M
+Small_Intestine,enterocyte of epithelium of small intestine,TSP14,1100,tissue-specific,epithelial,59,M
+Liver,hepatocyte,TSP14,1491,tissue-specific,epithelial,59,M
+Tongue,keratinocyte,TSP14,3648,tissue-specific,epithelial,59,M
+Kidney,kidney epithelial cell,TSP2,8158,tissue-specific,epithelial,61,F
+Prostate,luminal cell of prostate epithelium,TSP14,1032,tissue-specific,epithelial,59,M
+Mammary,luminal epithelial cell of mammary gland,TSP4,5160,tissue-specific,epithelial,38,F
+Pancreas,pancreatic acinar cell,TSP1,3851,tissue-specific,epithelial,59,F
+Pancreas,pancreatic acinar cell,TSP9,1147,tissue-specific,epithelial,37,M
+Pancreas,pancreatic ductal cell,TSP1,1545,tissue-specific,epithelial,59,F
+Lung,type ii pneumocyte,TSP1,1109,tissue-specific,epithelial,59,F
+Lung,type ii pneumocyte,TSP14,3864,tissue-specific,epithelial,59,M
+Lung,type ii pneumocyte,TSP2,3854,tissue-specific,epithelial,61,F
+Lymph_Node,b cell,TSP14,7848,B cell,immune,59,M
+Lymph_Node,b cell,TSP7,6960,B cell,immune,69,F
+Thymus,b cell,TSP14,1919,B cell,immune,59,M
+Lymph_Node,memory b cell,TSP2,2919,B cell,immune,61,F
+Salivary_Gland,memory b cell,TSP7,2812,B cell,immune,69,F
+Spleen,memory b cell,TSP14,2775,B cell,immune,59,M
+Spleen,memory b cell,TSP2,1779,B cell,immune,61,F
+Spleen,memory b cell,TSP7,1362,B cell,immune,69,F
+Thymus,memory b cell,TSP2,1829,B cell,immune,61,F
+Lymph_Node,naive b cell,TSP2,1324,B cell,immune,61,F
+Salivary_Gland,naive b cell,TSP7,1120,B cell,immune,69,F
+Lymph_Node,cd4-positive alpha-beta t cell,TSP14,5342,CD4 T cell,immune,59,M
+Lymph_Node,cd4-positive alpha-beta t cell,TSP7,1449,CD4 T cell,immune,69,F
+Salivary_Gland,cd4-positive helper t cell,TSP7,1097,CD4 T cell,immune,69,F
+Thymus,cd4-positive helper t cell,TSP14,3356,CD4 T cell,immune,59,M
+Thymus,cd4-positive helper t cell,TSP2,4248,CD4 T cell,immune,61,F
+Lymph_Node,"cd4-positive, alpha-beta memory t cell",TSP2,1241,CD4 T cell,immune,61,F
+Spleen,"cd4-positive, alpha-beta memory t cell",TSP14,1042,CD4 T cell,immune,59,M
+Blood,"cd4-positive, alpha-beta t cell",TSP1,1132,CD4 T cell,immune,59,F
+Blood,"cd4-positive, alpha-beta t cell",TSP2,1238,CD4 T cell,immune,61,F
+Large_Intestine,"cd4-positive, alpha-beta t cell",TSP14,2872,CD4 T cell,immune,59,M
+Small_Intestine,"cd4-positive, alpha-beta t cell",TSP14,5257,CD4 T cell,immune,59,M
+Lymph_Node,"naive thymus-derived cd4-positive, alpha-beta t cell",TSP2,1266,CD4 T cell,immune,61,F
+Lymph_Node,cd8-positive alpha-beta t cell,TSP14,5070,CD8 T cell,immune,59,M
+Blood,"cd8-positive, alpha-beta cytokine secreting effector t cell",TSP7,1361,CD8 T cell,immune,69,F
+Spleen,"cd8-positive, alpha-beta memory t cell",TSP14,2756,CD8 T cell,immune,59,M
+Large_Intestine,"cd8-positive, alpha-beta t cell",TSP14,2105,CD8 T cell,immune,59,M
+Salivary_Gland,"cd8-positive, alpha-beta t cell",TSP14,1878,CD8 T cell,immune,59,M
+Small_Intestine,"cd8-positive, alpha-beta t cell",TSP14,2231,CD8 T cell,immune,59,M
+Lymph_Node,innate lymphoid cell,TSP14,1339,ILC,immune,59,M
+Thymus,innate lymphoid cell,TSP14,2594,ILC,immune,59,M
+Lymph_Node,type i nk t cell,TSP14,3030,NK T cell,immune,59,M
+Blood,nk cell,TSP7,1681,NK cell,immune,69,F
+Spleen,nk cell,TSP14,1239,NK cell,immune,59,M
+Bladder,macrophage,TSP1,2004,macrophage,immune,59,F
+Bladder,macrophage,TSP2,2636,macrophage,immune,61,F
+Fat,macrophage,TSP10,2094,macrophage,immune,33,M
+Liver,macrophage,TSP6,1305,macrophage,immune,67,M
+Lung,macrophage,TSP1,8530,macrophage,immune,59,F
+Lung,macrophage,TSP2,3497,macrophage,immune,61,F
+Salivary_Gland,macrophage,TSP14,1761,macrophage,immune,59,M
+Vasculature,macrophage,TSP14,1394,macrophage,immune,59,M
+Vasculature,macrophage,TSP2,1660,macrophage,immune,61,F
+Blood,classical monocyte,TSP10,2053,monocyte,immune,33,M
+Blood,classical monocyte,TSP14,1875,monocyte,immune,59,M
+Blood,classical monocyte,TSP7,2846,monocyte,immune,69,F
+Lung,classical monocyte,TSP2,1099,monocyte,immune,61,F
+Spleen,classical monocyte,TSP14,2959,monocyte,immune,59,M
+Lymph_Node,plasma cell,TSP14,2092,plasma cell,immune,59,M
+Spleen,plasma cell,TSP14,1829,plasma cell,immune,59,M
+Thymus,plasma cell,TSP14,1465,plasma cell,immune,59,M
+Thymus,dn3 thymocyte,TSP14,1788,tissue-specific,immune,59,M
+Bladder,fibroblast,TSP1,3081,fibroblast,stromal,59,F
+Bladder,fibroblast,TSP2,1545,fibroblast,stromal,61,F
+Fat,fibroblast,TSP10,6191,fibroblast,stromal,33,M
+Fat,fibroblast,TSP14,2196,fibroblast,stromal,59,M
+Salivary_Gland,fibroblast,TSP14,1258,fibroblast,stromal,59,M
+Thymus,fibroblast,TSP14,3251,fibroblast,stromal,59,M
+Trachea,fibroblast,TSP6,1135,fibroblast,stromal,67,M
+Uterus,fibroblast,TSP4,2860,fibroblast,stromal,38,F
+Vasculature,fibroblast,TSP14,2840,fibroblast,stromal,59,M
+Vasculature,fibroblast,TSP2,2822,fibroblast,stromal,61,F
+Mammary,fibroblast of breast,TSP4,1961,fibroblast,stromal,38,F
+Fat,mesenchymal stem cell,TSP14,1300,mesenchymal stem cell,stromal,59,M
+Muscle,mesenchymal stem cell,TSP14,4858,mesenchymal stem cell,stromal,59,M
+Muscle,mesenchymal stem cell,TSP2,7130,mesenchymal stem cell,stromal,61,F
+Vasculature,smooth muscle cell,TSP14,1810,smooth muscle,stromal,59,M
+Vasculature,smooth muscle cell,TSP2,1232,smooth muscle,stromal,61,F
+Thymus,vascular associated smooth muscle cell,TSP14,1439,smooth muscle,stromal,59,M
+Heart,cardiac muscle cell,TSP12,7191,tissue-specific,stromal,74,M
+Muscle,skeletal muscle satellite stem cell,TSP14,1648,tissue-specific,stromal,59,M
+Muscle,skeletal muscle satellite stem cell,TSP2,2338,tissue-specific,stromal,61,F

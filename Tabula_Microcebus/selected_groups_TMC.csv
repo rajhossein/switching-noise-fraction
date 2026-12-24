@@ -1,0 +1,27 @@
+tissue,cell_type,donor,n_cells,family,compartment,age,sex
+Fat,capillary endothelial cell,L2,1626,endothelial,endothelial,10,Female
+Lung,capillary endothelial cell,L4,2244,endothelial,endothelial,11,Male
+Skin,basal cell of epidermis,L2,2200,basal,epithelial,10,Female
+Skin,basal cell of epidermis,L4,7808,basal,epithelial,11,Male
+Tongue,oral mucosa squamous cell,L2,1099,keratinocyte,epithelial,10,Female
+Tongue,oral mucosa squamous cell,L4,3749,keratinocyte,epithelial,11,Male
+Skin,hair follicle cell,L2,1162,tissue-specific,epithelial,10,Female
+Skin,hair follicle cell,L4,1995,tissue-specific,epithelial,11,Male
+Testes,spermatid,L4,2723,tissue-specific,germ,11,Male
+Testes,spermatocyte,L4,2818,tissue-specific,germ,11,Male
+Pancreas,B cell,L4,1898,B cell,immune,11,Male
+Blood,"CD4-positive, alpha-beta T cell",L1,1453,CD4 T cell,immune,9,Male
+Fat,"CD4-positive, alpha-beta T cell",L2,3050,CD4 T cell,immune,10,Female
+Mammary_gland,"CD4-positive, alpha-beta T cell",L3,3766,CD4 T cell,immune,11,Female
+Pancreas,"CD4-positive, alpha-beta T cell",L4,1143,CD4 T cell,immune,11,Male
+Liver,"CD8-positive, alpha-beta T cell",L3,1339,CD8 T cell,immune,11,Female
+Lung,natural killer cell,L4,3151,NK cell,immune,11,Male
+Lung,alveolar macrophage,L2,1163,macrophage,immune,10,Female
+Lung,alveolar macrophage,L4,2973,macrophage,immune,11,Male
+Lung,macrophage,L4,1017,macrophage,immune,11,Male
+Bone,monocyte,L2,1484,monocyte,immune,10,Female
+Lung,monocyte,L1,1023,monocyte,immune,9,Male
+Lung,monocyte,L4,1411,monocyte,immune,11,Male
+Bone_marrow,erythroid lineage cell,L4,3972,tissue-specific,megakaryocyte-erythroid,11,Male
+Bladder,fibroblast,L4,1924,fibroblast,stromal,11,Male
+Fat,fibroblast,L2,1550,fibroblast,stromal,10,Female

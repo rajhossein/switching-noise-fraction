@@ -1,0 +1,4 @@
+downloaded: 2026-10-04
+go-basic.obo: data-version: releases/2026-07-26
+goa_human.gaf: !date-generated: 2026-05-21T08:10
+mgi.gaf (not included; needed only for the optional mouse run, --atlas TMS): !date-generated: 2026-05-21T08:34

@@ -1,0 +1,31 @@
+tissue,cell_type,donor,n_cells,age_m,sex,family,compartment
+Bladder,bladder urothelial cell,18-M-52,1385,18,male,tissue-specific,epithelial
+Limb_Muscle,mesenchymal stem cell,1-M-62,1247,1,male,mesenchymal stem cell,stromal
+Limb_Muscle,mesenchymal stem cell,1-M-63,1109,1,male,mesenchymal stem cell,stromal
+Limb_Muscle,mesenchymal stem cell,18-M-52,1328,18,male,mesenchymal stem cell,stromal
+Limb_Muscle,mesenchymal stem cell,21-F-55,1077,21,female,mesenchymal stem cell,stromal
+Mammary_Gland,T cell,3-F-57,1077,3,female,T cell,immune
+Marrow,granulocytopoietic cell,30-M-2,1232,30,male,tissue-specific,immune
+Spleen,B cell,1-M-63,1755,1,male,B cell,immune
+Spleen,B cell,3-F-56,2934,3,female,B cell,immune
+Spleen,B cell,3-M-8,1734,3,male,B cell,immune
+Spleen,B cell,18-F-50,2226,18,female,B cell,immune
+Spleen,B cell,18-F-51,2345,18,female,B cell,immune
+Spleen,B cell,21-F-54,2079,21,female,B cell,immune
+Spleen,B cell,21-F-55,2383,21,female,B cell,immune
+Spleen,B cell,24-M-58,1166,24,male,B cell,immune
+Spleen,B cell,30-M-4,2162,30,male,B cell,immune
+Spleen,B cell,30-M-5,1933,30,male,B cell,immune
+Spleen,T cell,3-F-56,1081,3,female,T cell,immune
+Tongue,basal cell of epidermis,1-M-62,1035,1,male,basal,epithelial
+Tongue,basal cell of epidermis,3-F-56,1023,3,female,basal,epithelial
+Tongue,basal cell of epidermis,3-M-8,1528,3,male,basal,epithelial
+Tongue,basal cell of epidermis,3-M-9,1413,3,male,basal,epithelial
+Tongue,basal cell of epidermis,18-M-52,1833,18,male,basal,epithelial
+Tongue,keratinocyte,1-M-62,1406,1,male,keratinocyte,epithelial
+Tongue,keratinocyte,1-M-63,1305,1,male,keratinocyte,epithelial
+Tongue,keratinocyte,3-M-8,1557,3,male,keratinocyte,epithelial
+Tongue,keratinocyte,3-M-9,1065,3,male,keratinocyte,epithelial
+Tongue,keratinocyte,18-M-52,1819,18,male,keratinocyte,epithelial
+Tongue,keratinocyte,24-M-58,1090,24,male,keratinocyte,epithelial
+Tongue,keratinocyte,24-M-59,1015,24,male,keratinocyte,epithelial

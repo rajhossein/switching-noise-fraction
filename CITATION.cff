@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Estimating the fraction of intrinsic noise arising from stochasticity in promoter ON-OFF dynamics from single-cell transcriptomic data"
+type: software
+authors:
+  - family-names: Hossein
+    given-names: Sk Raj
+    affiliation: "School of Biological Sciences, University of Edinburgh"
+  - family-names: Grima
+    given-names: Ramon
+    affiliation: "School of Biological Sciences, University of Edinburgh; Laufer Center for Physical and Quantitative Biology, Stony Brook University"
